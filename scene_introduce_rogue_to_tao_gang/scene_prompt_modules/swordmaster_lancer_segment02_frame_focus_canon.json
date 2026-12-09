@@ -2,7 +2,7 @@
   "title": "SWORDMASTER and LANCER Rogue Conversation",
   "duration": "10 seconds",
   "aspect_ratio": "4:3",
-  "style": "grounded cinematic realism, Nolan influenced",
+  "style": "cinematic realism in the style of Christopher Nolan",
 
   "global_requirements": {
     "analyze_images": true,
@@ -38,8 +38,8 @@
     "lighting_match": "SCENE_CANON",
     "palette_match": "SCENE_CANON",
     "props_match": "SCENE_CANON",
-    "setting": "monastery tea room, afternoon, serene and muted",
-    "props": ["tea cup", "low table", "traditional seating"],
+    "setting": "a quiet monastery tea room in muted afternoon light",
+    "props": ["teacup", "low table", "traditional seating"],
     "pacing": "tight and controlled to fit ten seconds",
     "start_frame_preservation": {
       "camera_angle": true,
@@ -55,8 +55,8 @@
   "shot_sequence": [
     {
       "shot": "Shot One",
-      "camera": "closeup, three quarter, 85mm lens",
-      "action": "LANCER turns gaze toward SWORDMASTER, expression curious and engaged",
+      "camera": "close view of the face at a ¾ angle with an 85 mm lens",
+      "action": "LANCER looks toward SWORDMASTER with curiosity.",
       "dialogue": "",
       "markers": {
         "demeanor": "calm, attentive, grounded"
@@ -64,7 +64,7 @@
     },
     {
       "shot": "Shot Two",
-      "camera": "closeup, three quarter",
+      "camera": "close view of the face at a ¾ angle",
       "action": "SWORDMASTER exhales softly, amused and lightly mocking",
       "dialogue": "",
       "markers": {
@@ -75,17 +75,17 @@
     },
     {
       "shot": "Shot Three",
-      "camera": "medium, three quarter, 50mm lens",
-      "action": "LANCER speaks with shift from skepticism to respect",
-      "dialogue": "At first I thought it was just nonsense, but then I realized you meant that red haired guy. I know him, and I respect him because he saved the Airbender from falling into the Abyss of Turbid Chi.",
+      "camera": "medium shot at a ¾ angle with a 50 mm lens",
+      "action": "LANCER begins skeptically and speaks with respect by the end of the line.",
+      "dialogue": "At first I thought it was just nonsense, but then I realized you meant the guy with red hair. I know him, and I respect him because he saved the Airbender from falling into the Abyss of Turbid Chi.",
       "markers": {
         "demeanor": "calm, attentive, grounded"
       }
     },
     {
       "shot": "Shot Four",
-      "camera": "closeup, three quarter",
-      "action": "Cut back to SWORDMASTER with tea, maintaining continuity",
+      "camera": "close view of the face at a ¾ angle",
+      "action": "Cut back to SWORDMASTER with her teacup in the same hand.",
       "dialogue": "",
       "markers": {
         "right_eye_covered": true,
@@ -96,7 +96,7 @@
   ],
 
   "continuity_requirements": {
-    "starting_point": "Immediately after SWORDMASTER mocking list of titles",
+    "starting_point": "Immediately after SWORDMASTER finishes mocking the list of titles.",
     "visual_markers": {
       "right_eye_covered": true,
       "light_green_hair_clip_visible": true,

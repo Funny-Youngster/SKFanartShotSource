@@ -1,57 +1,56 @@
 Title: SWORDMASTER and LANCER Rogue Conversation
 Duration: ten seconds
-Aspect Ratio: four by three
-Style: grounded cinematic realism, Nolan influenced
+Aspect Ratio: 4:3
+Style: cinematic realism in the style of Christopher Nolan
 
 Global Requirements
-Analyze all provided images.
+Look at every reference image before you begin.
 Identify SWORDMASTER_MODEL.
 Identify LANCER_MODEL.
 Identify SCENE_CANON.
 Characters must match their model sheets.
 Environment must match SCENE_CANON.
-No color drift.
-No outfit changes.
+Keep the colors and outfits consistent.
 Camera motion must remain minimal and controlled.
 Opening frame must match SCENE_CANON exactly.
 
 Character Constraints
-SWORDMASTER: right eye covered, light green hair clip visible, slender, cup always in the same hand, must match SWORDMASTER_MODEL.
-LANCER: calm, attentive, grounded demeanor, must match LANCER_MODEL.
+SWORDMASTER: Match her slender build to SWORDMASTER_MODEL. Her bangs cover her right eye, her pale green clip stays visible, and she holds the cup in the same hand.
+LANCER: Match his appearance to LANCER_MODEL and keep him calm and attentive.
 
 Scene Constraints
 Environment, lighting, palette, and props must match SCENE_CANON.
-Start frame must preserve identical camera angle, poses, lighting, props, color, exposure, and framing.
+Match the camera angle, poses, lighting, props, colors, exposure, and composition in the opening frame.
 
 Shot Sequence
 Shot One
-Camera: medium, eye level
-Action: SWORDMASTER seated exactly as in SCENE_CANON, lifting cup
-Dialogue: Have you heard of a guy named Rogue.
+Camera: medium shot at eye level
+Action: SWORDMASTER lifts her cup, seated just as she is in SCENE_CANON.
+Dialogue: Have you heard of a guy named Rogue?
 Markers: right eye covered, hair clip visible, cup in same hand
 
 Shot Two
-Camera: medium, eye level
+Camera: medium shot at eye level
 Action: LANCER turns toward SWORDMASTER
-Dialogue: No. What happened.
+Dialogue: No. What happened?
 
 Shot Three
-Camera: closeup, three quarter
-Action: SWORDMASTER with cup near lips
+Camera: close view of her face at a ¾ angle
+Action: SWORDMASTER holds the cup near her lips.
 Dialogue: He has been giving himself a whole list of titles.
 Markers: right eye covered, hair clip visible, cup in same hand
 
 Shot Four
-Camera: medium, three quarter
-Action: SWORDMASTER gestures with free hand
+Camera: medium shot at a ¾ angle
+Action: SWORDMASTER gestures with her free hand.
 Dialogue: The OG of the Knight Gang. The true believer of Interdimensionalism. Representative of the House of Knight. I could throw out these posh phrases all day.
 Markers: right eye covered, hair clip visible, cup in same hand
 
 Segment Metadata
 Segment One
-Setting: monastery tea room, afternoon, serene and muted, props include tea cup, low table, traditional seating
-Camera: medium closeup, fifty millimeter lens, centered with slight dutch angle, slow push in, shallow focus on visible eye and hair clip, rule of thirds composition
-Lighting: soft window light from the left, minimal fill, rim light on hair, low key
-Dialogue: Have you heard of a guy named Rogue. delivered in a measured and aloof tone
-Aspect Ratio: four by three
+Setting: A quiet monastery tea room in the afternoon, with muted colors, a teacup, a low table, and traditional seating.
+Camera: Frame a medium close view with a 50 mm lens and a slight Dutch tilt. Move slowly closer. Center the subject and use the rule of thirds to place her visible eye and hair clip in shallow focus.
+Lighting: Use soft window light from the left, little fill, and a rim of light on the hair. Keep the overall lighting subdued.
+Dialogue: Ask “Have you heard of a guy named Rogue?” in a measured, aloof voice.
+Aspect Ratio: 4:3
 Duration: ten seconds

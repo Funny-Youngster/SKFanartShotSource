@@ -10,13 +10,13 @@
 
     <visualLocks>
       <SWORDMASTER>
-        <rule priority="highest">Right eye must remain fully covered by bangs.</rule>
-        <rule priority="highest">Light green hair clip must remain visible on the bangs.</rule>
+        <rule priority="highest">Keep her bangs over her right eye.</rule>
+        <rule priority="highest">Keep the pale green clip visible in her bangs.</rule>
       </SWORDMASTER>
     </visualLocks>
 
     <environment>
-      <rule>Lighting, outfits, proportions, and scene continuity must match all previous panels.</rule>
+      <rule>Match the lighting, clothing, proportions, and setting to the previous panels.</rule>
     </environment>
   </continuity>
 
@@ -30,14 +30,13 @@
 
       <action>
         <description>
-          LANCER faces the camera in a closeup. Maintain his canonical appearance and proportions.
-          He gives a calm, elegant smile.
+          Frame LANCER’s face as he looks at the camera with a quiet smile. Match his features and proportions to his sheet.
         </description>
       </action>
 
       <dialogue>
         <line speaker="LANCER">I thought it was just politically correct nonsense…</line>
-        <line speaker="LANCER">but yeah, I just realized I know that red haired guy. I kind of respect him.</line>
+        <line speaker="LANCER">but yeah, I just realized I know that guy with red hair. I kind of respect him.</line>
         <line speaker="LANCER">He did save the Airbender from falling into the Abyss of Turbid Qi.</line>
       </dialogue>
     </panel>
@@ -50,9 +49,7 @@
 
       <action>
         <description>
-          Closeup of SWORDMASTER. Her right eye remains fully covered by her bangs, and the
-          light green hair clip is clearly visible. She takes a slow sip of tea, then sets the cup
-          down with aloof grace.
+          Frame SWORDMASTER’s face as she takes a slow sip of tea and calmly sets the cup down. Her bangs cover her right eye, and the pale green clip stays visible.
         </description>
       </action>
 

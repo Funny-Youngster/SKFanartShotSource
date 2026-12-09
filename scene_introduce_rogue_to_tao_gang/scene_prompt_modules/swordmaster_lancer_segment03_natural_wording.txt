@@ -1,31 +1,21 @@
-The segment runs ten seconds in a four by three aspect ratio and maintains a grounded cinematic realism influenced by Nolan. All provided images must be analyzed. The system must correctly identify SWORDMASTER_MODEL, LANCER_MODEL, and SCENE_CANON. Characters must match their model sheets exactly, and the environment must match the established scene canon. There can be no color drift, no outfit changes, and camera motion must remain minimal and controlled. The opening frame must match the canonical scene precisely.
+Film the final segment in 4:3. It lasts ten seconds. Use cinematic realism in the style of Christopher Nolan. Identify SWORDMASTER_MODEL, LANCER_MODEL, and SCENE_CANON from the supplied images. Match the opening frame to the scene reference and use the model sheets for the characters. Keep movement small and the costumes and colors consistent.
 
-Character Requirements
-The Swordmaster’s right eye remains covered by her bangs, and her light green hair clip stays visible at all times. She is slender, and her tea cup stays in the same hand throughout the segment. Her appearance must match the Swordmaster model sheet exactly.
+Characters and setting
 
-The Lancer maintains a calm, attentive, grounded demeanor consistent with his model sheet.
+Start immediately after Lancer says he respects Rogue. Lancer remains calm and attentive. Swordmaster is slender. Her bangs cover her right eye, her pale green clip stays visible, and the teacup stays in the same hand.
 
-Scene Requirements
-The monastery tea room remains the setting. Afternoon light filters in with a serene, contemplative calm. The palette stays muted, and all props remain unchanged: the tea cup, the low table, and traditional seating. The pacing is moderate, carrying forward the continuity from the Swordmaster’s earlier mocking list of titles. A pause after the question and a subtle smile mark the emotional beat. Although the global duration is ten seconds, the internal pacing carries the weight of an eighteen second rhythm to preserve gravitas.
+Keep the monastery tea room quiet in the afternoon light. Match the muted palette, teacup, low table, and traditional seating. Carry forward the pause after the question and the small smile from the earlier exchange. Within the ten seconds available, give the gestures the unhurried rhythm of a scene lasting eighteen seconds.
 
-Narrative Action
-The Swordmaster takes a slow sip of tea and sets the cup down. She reveals Rogue’s impending arrival at the monastery, delivering the information with Taoist philosophical weight.
+Action and camera
 
-Camera Direction
-The shot is a closeup captured with an 85mm prime lens. The Swordmaster is centered in the frame, with her bangs and hair clip clearly visible. The camera performs a slow tilt downward to follow the cup as she lowers it, then returns to her face. Focus remains sharp on her face and hair clip, while the cup stays slightly soft. The composition maintains vertical symmetry, with the hair clip positioned at the golden ratio point.
+Swordmaster takes a slow sip and sets the cup on the table. She tells Lancer that Rogue is coming to the monastery. Give her time to finish the sip, put the cup down, and then speak.
 
-Lighting
-Soft window light enters from camera left, serving as the key light. Fill light is minimal to preserve a sense of mystery. A subtle accent highlights the light green hair clip. The overall mood is philosophical and determined.
+Use an 85 mm prime lens and center her face. Tilt slowly down with the cup, then return to her face. Keep her visible eye and hair clip sharp and the cup slightly soft. Frame her with vertical symmetry and place the clip at the golden ratio point.
 
-Pacing
-The rhythm is slow and weighty, with deliberate pauses. The emotional beat is defined by the sip of tea, the placement of the cup, and the delivery of the dialogue.
+Bring soft window light in from camera left. Use little fill to keep a sense of mystery and let a small highlight catch the clip. Her voice is calm and resolute, especially as she explains what Taoists value in a champion.
 
 Dialogue
-The Swordmaster speaks with calm, resolute philosophical weight. Her line is delivered with steady composure:
 
 “Rogue is coming to the monastery. We’re going to meet him. Ignoring him isn’t an option. And as Taoists, we value champions who can do things that are metareal.”
 
-Her bangs continue to cover her right eye throughout the action.
-
-Continuity
-The segment begins immediately after the Lancer’s statement of respect. It concludes with a stable exit state that leads into the next sequence. All visual markers remain consistent: the hair clip stays visible, the right eye remains covered, and the props and lighting remain unchanged. The match cut aligns perfectly with segments one and two.
+Hold the final composition steady for the next cut. Match the camera angle, lighting, props, hair clip, and covered eye to the first two segments. Keep the dialogue in English and disable automatic translation.

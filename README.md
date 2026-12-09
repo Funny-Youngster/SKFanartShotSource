@@ -1,137 +1,63 @@
 # SKFanartShotSource
 
-A working archive of **model sheets**, **story plates**, and **prompt modules** for Soul Knight fan cinema: comics, short videos, animations, and key art.
+This is a collection of model sheets, comic panels, scene references, video takes, and prompts for Soul Knight fan productions. The sheets show how each character looks. The scene files show how the artists carry details such as Swordmaster’s hair clip, the position of a teacup, or the direction of the afternoon light from one shot to the next.
 
-Everything here is versioned, reviewable, and easy to pull. Large prompt libraries and reference images do not belong in a zip file or behind an upload limit on Discord, so they live here instead, where a costume revision is a commit you can read.
+## Browse the demo
 
-Open [`main.html`](main.html) in a browser for the illustrated tour.
+Open `main.html` in your browser with all eight asset folders beside it. The page reads the artwork, videos, and prompts directly from those folders. You can browse offline without installing anything or starting a server. When you have an internet connection, the page can also load typefaces from Google Fonts. [Open the demo](main.html)
 
----
+- Select an image to see it at full size and read its filename. Use the arrow keys to move through the gallery and Escape to close it.
+- In the cast section, choose the Knight Gang, the Tao Gang, or the group pictures. The Pantheon sheets appear beside their red carpet scene.
+- The tea room section has four playable takes. The dialogue link beside the comic opens the script.
+- The prompt reader has four excerpts. **Copy** copies the selected excerpt, and **Full source** opens the complete file.
 
-## Why this exists
+To get a local copy, download and extract the repository from GitHub, or run these commands and open `main.html` from the resulting folder.
 
-Generated characters drift. Hair loses a hand of length between panels, a sash forgets its trim, someone gains two inches the moment the camera moves.
-
-This archive stops the drift before it reaches the render. Model sheets are the reference for character appearance; some characters have more than one sheet or version. The prompts call for fidelity to those sheets and reject substitutions.
-
-Three rules travel with the files:
-
-1. **Sheet authority.** The model sheets are the sole reference for every visual attribute. Nothing reaches a render unless it appears on the sheet first, and no detail is invented, altered, or quietly dropped.
-2. **Locked continuity.** Retrieval anchors hold appearance, environment, lighting direction, and eye level steady from one panel to the next. Weapons stay static props unless a shot calls for them.
-3. **Read in the open.** Revisions arrive as commits and pull requests, so the canon carries a history rather than a folder of files named final and final two.
-
----
-
-## What is inside
-
-| Kind                           | Count |
-| :----------------------------- | ----: |
-| Character model sheets         |    35 |
-| Scene plates and story frames  |    14 |
-| Prompt and specification files |    19 |
-| Video takes                    |     4 |
-| Dialogue transcripts           |     1 |
-| Total asset files              |    73 |
-
-These counts cover the eight asset folders, excluding repository documentation and the HTML page. The prompt and specification total includes the environment extraction schema and reconstruction JSON.
-
-Three casts are covered: the **Knight Gang**, the **Tao Gang**, and the **Pantheon of Three**.
-
----
-
-## Repository structure
-
-### `KnightGangRefs/` · 20 sheets
-
-Full turnarounds for the Knight Gang, from the founding four through the Werewolf, the Robot, and the Interdimensional Traveler. Each sheet carries the front, both profiles, the back, and portrait insets, so a prompt can be held to any angle.
-
-### `TaoGang_ModelSheets/` · 11 sheets
-
-The monastery cast, including an unarmed Swordmaster and second versions of the Lancer and Yin Yang Adept. Use these for pose, outfit, and proportion continuity.
-
-### `the_pantheon_of_three/` · 10 files
-
-Sheets, a prompt library, and two scene renders for the trio. Split three ways:
-
-- `the_pantheon_of_three_model_sheets/` for Costume Prince, Warliege, and Trickster
-- `the_pantheon_of_three_prompt_library/` for the per character reference prompts and the spotlight walk staging file
-- `the_pantheon_of_three_scene_renders/` for the final key art and the same hall kept as a cleared plate
-
-### `tao_gang_meetup_comic_assets/` · 6 files
-
-Three finished comic plates and the continuity prompts behind them, split by the beat each one covers. Good for multi panel work where recognition has to survive across the whole sequence.
-
-### `scene_introduce_rogue_to_tao_gang/` · 20 files
-
-The largest folder, and the closest thing here to a full production. A tea room conversation cut as three continuous segments:
-
-- `scene_opening_frames/`, `scene_transition_frames/`, `scene_closing_frames/` for the plates that hand one shot to the next
-- `scene_prompt_modules/` for three segments, with available structured and natural wording variants
-- `scene_video_materials/` for four takes that were held back from the cut
-- `scene_dialogue_text/` for the script
-- `Setting_Extraction_and_Replication/` for the schema that reads an environment out of a plate and rebuilds it without the characters
-
-### `knight-gang-selfie-assets/` · 2 files
-
-The founding four group shot and the request that built it, down to who holds the camera and where the device has to be.
-
-### `no_discord_no_concord_assets/` · 2 files
-
-A setting plate and a video prompt specifying seven to eight seconds for the confrontation among the ruins, written shot by shot with timings.
-
-### `selfie_prompt_modules/` · 2 files
-
-The reusable selfie request in both XML and JSON, carrying the sheet authority block that the rest of the library leans on.
-
-### `.gitignore`
-
-Keeps platform clutter such as `.DS_Store` out of version control.
-
-> Folders evolve. Check the commit history for the current intent behind any of them.
-
----
-
-## Getting started
-
-### Clone the repository
-
-```bash
+```sh
 git clone https://github.com/Funny-Youngster/SKFanartShotSource.git
 cd SKFanartShotSource
 ```
 
-### Browse the archive
+## Current collection
 
-```bash
-open main.html          # macOS
-xdg-open main.html      # Linux
-start main.html         # Windows
-```
+The eight asset folders contain **76 files**.
 
-The page reads the images and videos straight from the folders, so there is no build step and nothing to install. Its one network request is the web font stylesheet from Google Fonts. Without a connection the page still works in full and falls back to system fonts.
+- **38 character model sheets** cover the Knight Gang, the Tao Gang, and the Pantheon of Three.
+- **14 scene images** include three comic plates, seven frames from the tea room sequence, two Pantheon renders, the founding four selfie, and the confrontation among the ruins.
+- **19 prompts and specifications** cover the scenes, characters, and group pictures. This count includes the guide to reading a scene and the JSON instructions for rebuilding its setting.
+- **4 video takes** show alternate versions of the tea room conversation.
+- **1 dialogue transcript** contains Swordmaster and Lancer’s conversation about Rogue.
 
-### Render a shot
+The demo opens 61 of these files directly. That covers all 52 images, all four videos, the transcript, and four featured prompt files. The other 15 prompts and specifications are in the folders below.
 
-1. Pick the model sheets for everyone who appears in frame and attach them as reference images.
-2. Pick a prompt module that matches what you want. Start from `selfie_prompt_modules/` for character portraits, `tao_gang_meetup_comic_assets/` for sequences, or `scene_introduce_rogue_to_tao_gang/scene_prompt_modules/` for video.
-3. Keep the sheet authority block intact. It is the part that stops the drift.
-4. Feed the previous plate back in as the environment anchor when you continue a sequence.
+## Find the files
 
----
+### Characters and the red carpet scene
 
-## Contributing
+- **Knight Gang.** The 22 sheets include the founding four, Trapmaster, and Miner. Miner’s sheet shows her helmet and pickaxe from four angles. The collection also includes revised art for Werewolf and Time Traveling Ninja. [Knight Gang sheets](KnightGangRefs/) · [Trapmaster](KnightGangRefs/trapmaster_model_sheet.jpg) · [Miner](KnightGangRefs/miner_model_sheet.jpeg)
+- **Tao Gang.** The 11 sheets include Swordmaster with and without her weapon, two versions of Lancer, and two versions of Yin Yang Adept. Both Lancer sheets and the armed Swordmaster sheet have revised artwork. [Tao Gang sheets](TaoGang_ModelSheets/)
+- **The Pantheon of Three.** This folder holds 11 files. Costume Prince and Trickster have two sheets each, and Warliege has one. Each character has an XML reference prompt. The fourth prompt describes the spotlight walk in plain text. The two renders show the trio entering the hall and the hall on its own. [Pantheon collection](the_pantheon_of_three/) · [Second Costume Prince sheet](the_pantheon_of_three/the_pantheon_of_three_model_sheets/costume_prince_model_sheet_2.jpeg) · [Spotlight walk prompt](the_pantheon_of_three/the_pantheon_of_three_prompt_library/the_pantheon_of_three_spotlight_walk_prompt_file.txt) · [Entrance artwork](the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_spotlight_entrance.jpeg)
 
-Fork it, extend a cast, add a scene pack. A few things keep the canon usable for everyone:
+### Comics and video
 
-- Add a model sheet before you add prompts that depend on it.
-- Keep one character per sheet, drawn as a full turnaround.
-- When you revise a design, commit the sheet and say what changed in the message. That message is the changelog.
-- Name new folders after the scene or cast they serve, not after the tool that made them.
+- **The Tao Gang meetup.** Three comic plates and three prompts follow the conversation over tea through Rogue’s arrival with Airbender. The prompts specify the dialogue, who appears in each panel, and where the props belong. [Meetup comic files](tao_gang_meetup_comic_assets/)
+- **Talk About the Rogue.** The 20 files include four opening frames, two transition frames, one closing frame, six prompts for three segments, four unused video takes, and the dialogue transcript. The remaining two files describe how to read the setting from an image and rebuild it without the characters. [Tea room scene](scene_introduce_rogue_to_tao_gang/) · [Segment prompts](scene_introduce_rogue_to_tao_gang/scene_prompt_modules/) · [Dialogue](scene_introduce_rogue_to_tao_gang/scene_dialogue_text/dialogue.txt)
+- **No Discord, No Concord.** The two files are a setting image and a prompt for a sequence lasting seven to eight seconds. It stages Rogue and Airbender among the pyramids and gives camera directions for each shot. [Ruins scene files](no_discord_no_concord_assets/)
 
----
+### Group pictures
+
+- **The founding four.** The two files are a group portrait of Knight, Rogue, Wizard, and Assassin and the XML prompt for their selfie. [Founding four files](knight-gang-selfie-assets/)
+- **The Tao Gang selfie.** Two files give the same group selfie instructions in XML and JSON. They call for seven character sheets and describe how to arrange the group and keep the camera outside the frame. [Tao Gang selfie prompts](selfie_prompt_modules/)
+
+## Make or contribute a shot
+
+1. Choose a model sheet for each character and attach it to the prompt. If a character has two sheets, pick the version you want to use throughout the sequence.
+2. Choose a prompt from the scene folder. For the tea room conversation, start with the opening frame and use the prompt for the segment you want to make.
+3. When you continue a scene, use the preceding frame to match the camera angle, light, costumes, and props. For example, Swordmaster keeps the cup in the same hand while her sword rests against the bench.
+4. When adding a character, include a sheet that shows the design from several angles. Keep related files together, name the folder for the cast or scene, and describe the change in your commit. If a filename changes, update its references in the demo.
 
 ## Credits
 
-Kept by [@Funny-Youngster](https://github.com/Funny-Youngster) and [@LostInHustle](https://github.com/LostInHustle).
+Funny Youngster and LostInHustle maintain the archive. [Funny Youngster on GitHub](https://github.com/Funny-Youngster) · [LostInHustle on GitHub](https://github.com/LostInHustle)
 
-Soul Knight is a trademark of ChillyRoom. This is an unofficial archive built by fans and carries no affiliation with the studio.
+Soul Knight is a trademark of ChillyRoom. Fans maintain this project independently of the studio.

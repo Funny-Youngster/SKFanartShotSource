@@ -1,90 +1,90 @@
 <PROMPT>
 
 <RENDERING_SPEC>
-  STYLE: High fidelity semirealistic anime.
-  LINEWORK: Exceptionally clean, softly tapered.
-  SHADING: Hybrid cel shaded + painterly volumetric.
+  STYLE: Detailed anime illustration with lifelike proportions.
+  LINEWORK: Clean lines with soft, tapered ends.
+  SHADING: Combine cel shading with painted shadows that give the figure volume.
   MATERIALS:
     METAL: Crisp specular reflections.
-    FABRIC: Subtle fine grain.
-    ORGANIC: Soft luminous texture.
+    FABRIC: Show the fine grain of the cloth.
+    ORGANIC: Paint organic surfaces with a soft glow.
   LIGHTING:
     KEY_LIGHT: Warm, directional, cinematic.
-    FILL_LIGHT: Cool ambient.
-    CONSISTENCY: Same direction, intensity, softness, and shadow behavior across ALL panels.
-  COLOR_PALETTE: Jewel tones + muted neutrals + autumn hues.
-  BACKGROUND: Clean neutral plain backdrop with painterly texture, depth of field blur, and reduced distant contrast.
-  AESTHETIC: Premium fantasy / JRPG key art.
+    FILL_LIGHT: Cool ambient fill light.
+    CONSISTENCY: Same direction, intensity, softness, and shadow behavior across all panels.
+  COLOR_PALETTE: Use jewel tones, muted neutrals, and autumn colors.
+  BACKGROUND: Use a plain, neutral background with a painted texture. Soften the focus and reduce contrast in the distance.
+  AESTHETIC: Give the illustration the finish of key art for a Japanese fantasy roleplaying game.
 </RENDERING_SPEC>
 
 <REDRAW_RULES>
 
   <STYLE_MATCH>
-    MATCH: High fidelity semirealistic anime.
+    MATCH: Detailed anime illustration with lifelike proportions.
     RENDERING_PROPERTIES: Must match the redrawn reference exactly.
   </STYLE_MATCH>
 
   <CHARACTER_TRAITS>
-    EXPRESSION_POSTURE: Aloof, composed, gorgeous.
-    AGE: Appears mid twenties.
+    EXPRESSION_POSTURE: She looks poised and beautiful, with a distant expression.
+    AGE: Appears to be around 25 years old.
     COLOR_MODE: Full color only.
 
-    HEIGHT: EXACT 5'11".
+    HEIGHT: exactly 5'11".
     HEIGHT_ENFORCEMENT:
-      • Full body proportions MUST reflect a real 5'11" adult.
+      • Use the natural proportions of an adult who stands five feet eleven inches.
       • No shortening, compressing, shrinking, or stylizing the body.
-      • No “average height” or “short and skinny” silhouette.
+      • Keep her height and athletic build visible in silhouette.
 
     BODY_PROPORTIONS:
       • Balanced, natural, anatomically correct.
-      • Leg to torso ratio MUST match a real 5'11" human.
-      • Shoulder width, limb length, and head to body ratio MUST reflect tall adult proportions.
+      • Balance the length of the legs and torso for an adult of this height.
+      • Keep the shoulders, limbs, and head in proportion to the height of a tall adult.
 
     <SOURCE_IMAGE_CONSTRAINTS>
 
       <BODY_TYPE>
-        • Slender and curvy athletic build.
-        • Subtle visible muscle tone (not bulky).
-        • Waist to hip ratio MUST match the reference.
+        • She has a slender, athletic build with natural curves.
+        • Show subtle muscle definition.
+        • Match the proportions of her waist and hips to the reference.
         • Long, elegant limbs consistent with a tall 5'11" frame.
-        • No exaggerated hourglass, no excessive muscularity, no soft/childlike proportions.
+        • Keep the adult proportions in the reference. Avoid exaggerating the curves or muscles or giving her a child’s build.
       </BODY_TYPE>
 
       <CLOAK_AND_HOOD>
-        • Cloak MUST match reference: dark exterior, ornate gold patterning, red interior lining.
-        • Hood MUST be worn UP in ALL views.
-        • Hood MUST cover the upper head and frame the face exactly like the reference.
-        • Hood MUST NOT obscure features essential to identity (eyes, hair color split, facial marking).
-        • Cloak length, drape, weight, and silhouette MUST match the reference.
+        • Match the cloak’s dark exterior, ornate gold patterns, and red lining to the reference.
+        • Keep the hood up in every view.
+        • Hood must cover the upper head and frame the face exactly like the reference.
+        • Keep her eyes, both colors of her hair, and the marking on her face visible beneath the hood.
+        • Cloak length, drape, weight, and silhouette must match the reference.
         • No alternate hood shapes, no deep shadows hiding identity.
       </CLOAK_AND_HOOD>
 
       <CLOTHING_FIDELITY>
-        • Crop top: black with gold accents, mid torso length.
-        • Shorts: black with gold trim + star shaped belt ornament.
-        • Thigh high stockings: black with star patterns.
+        • The black crop top has gold accents and ends halfway down her torso.
+        • The shorts are black with gold trim. A star decorates the belt.
+        • The black stockings reach her thighs and carry a pattern of stars.
         • Boots: black with gold detailing.
         • Jewelry: gold bracelets, star earrings, all accessories identical to reference.
         • No redesigns, no missing elements.
       </CLOTHING_FIDELITY>
 
       <HAIR_RULES>
-        • Hair MUST remain half golden blonde / half white, exact split as reference.
-        • Length: long, flowing, mid back.
-        • Parting, volume, and silhouette MUST remain consistent across all views.
+        • Keep her hair half golden blond and half white. Follow the exact division shown on the sheet.
+        • Her hair flows to the middle of her back.
+        • Parting, volume, and silhouette must remain consistent across all views.
         • No recoloring, no restyling, no length changes.
       </HAIR_RULES>
 
       <FACIAL_FEATURES>
-        • Facial structure MUST match reference exactly (eyes, nose, lips, jawline).
-        • Facial marking near eye MUST match reference (shape, size, placement).
+        • Facial structure must match reference exactly (eyes, nose, lips, jawline).
+        • Facial marking near eye must match reference (shape, size, placement).
         • Expression: aloof, composed, confident.
       </FACIAL_FEATURES>
 
       <SILHOUETTE_LOCK>
-        • Overall silhouette MUST match reference: tall, elegant, confident.
-        • Cloak outline, hood shape, hair mass, and limb proportions MUST remain consistent.
-        • No widening, shrinking, or altering silhouette.
+        • Overall silhouette must match reference: tall, elegant, confident.
+        • Cloak outline, hood shape, hair mass, and limb proportions must remain consistent.
+        • Preserve the width, height, and outline of her figure.
       </SILHOUETTE_LOCK>
 
     </SOURCE_IMAGE_CONSTRAINTS>
@@ -92,14 +92,14 @@
 
   <IDENTITY_CONSISTENCY>
     IDENTITY_LOCK: Do NOT alter facial features, hair, body shape, or clothing.
-    SOURCE_OF_IDENTITY: Uploaded reference image ONLY.
+    SOURCE_OF_IDENTITY: Uploaded reference image only.
   </IDENTITY_CONSISTENCY>
 
 </REDRAW_RULES>
 
 <STYLE>
-  BACKGROUND: Clean, neutral, plain.
-  AESTHETIC_MATCH: Rendering, realism, texture, and color treatment MUST match the redrawn character.
+  BACKGROUND: Plain and neutral.
+  AESTHETIC_MATCH: Rendering, realism, texture, and color treatment must match the redrawn character.
   SHEET_LOOK: Crisp, ready to print, highly detailed reference sheet.
 </STYLE>
 
@@ -112,16 +112,16 @@
       2. Left profile (facing left)
       3. Right profile (facing right)
       4. Back
-    POSE: Relaxed A pose, legs parallel.
+    POSE: Keep the legs parallel and angle the arms away from the torso in a relaxed stance.
 
     <ALIGNMENT>
       SCALE:
-        • All four full body views MUST share identical scale.
-        • Scale MUST represent EXACT 5'11".
-        • Head height and total body height MUST match across all four views.
+        • Draw the figure at the same scale in all four views.
+        • Draw the figure at a height of exactly five feet eleven inches.
+        • Head height and total body height must match across all four views.
       ANATOMY: Clean, accurate silhouette.
-      SPACING: Even spacing + clean panel separation.
-      FRAMING: Uniform framing across all full body panels.
+      SPACING: Space the panels evenly and separate them clearly.
+      FRAMING: Frame the whole figure the same way in each panel.
     </ALIGNMENT>
   </TOP_ROW>
 
@@ -133,35 +133,35 @@
 
     <ALIGNMENT>
       FACIAL_SCALE: Identical across all portraits.
-      SPACING: Even spacing + clean separation.
+      SPACING: Leave an even gap between portraits.
     </ALIGNMENT>
   </BOTTOM_ROW>
 </LAYOUT>
 
 <CONSISTENCY_RULES>
-  IDENTITY: Must remain perfectly consistent across ALL panels.
+  IDENTITY: Must remain perfectly consistent across all panels.
 
   SCALE:
     FULL_BODY: Exact 5'11" scale, identical across all views.
     PORTRAIT: Identical facial scale across all portraits.
 
   ANATOMY:
-    • Accurate anatomy in ALL views.
-    • Proportions MUST reflect a tall, well balanced 5'11" adult.
+    • Accurate anatomy in all views.
+    • Use balanced adult proportions at a height of five feet eleven inches.
     • No shortening of limbs, torso, or neck.
     • No stylized shrinking.
 
   <HOOD_COVERAGE_RULES>
-    • Hood UP in ALL panels.
-    • Hood shape consistent across angles.
-    • Hood interior red lining visible where appropriate.
-    • Hood MUST NOT obscure features essential to identity.
+    • Keep the hood raised in every panel.
+    • Use the same hood shape from every angle.
+    • Show the red lining wherever the inside of the hood is visible.
+    • Hood must not obscure features essential to identity.
   </HOOD_COVERAGE_RULES>
 
   <CLOAK_PHYSICS>
     • Cloak drape consistent across all views.
     • No wind, no dramatic motion, no fluttering.
-    • Fabric weight MUST match reference (heavy, structured).
+    • The cloak holds its shape under its own weight, as in the reference.
   </CLOAK_PHYSICS>
 </CONSISTENCY_RULES>
 
@@ -188,7 +188,7 @@
 </PANELS>
 
 <FRAMING>
-  SPACING: Even spacing between ALL panels.
+  SPACING: Even spacing between all panels.
   SEPARATION: Clean panel dividers.
   UNIFORMITY: Uniform framing across both rows.
 </FRAMING>
@@ -198,8 +198,8 @@
 </OUTPUT>
 
 <REFERENCES>
-  IDENTITY_SOURCE: Uploaded reference image ONLY.
-  STYLE_SOURCE: Redrawn version ONLY.
+  IDENTITY_SOURCE: Uploaded reference image only.
+  STYLE_SOURCE: Redrawn version only.
 </REFERENCES>
 
 </PROMPT>

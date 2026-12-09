@@ -9,21 +9,21 @@
     </referenceAssets>
 
     <identificationRules>
-      <step>Analyze all three images before generating any panel.</step>
-      <step>Identify the SWORDMASTER model sheet (Image 1).</step>
-      <step>Identify the LANCER model sheet (Image 2).</step>
-      <step>Identify the opening scene environment reference (Image 0).</step>
-      <step>Assign them as SWORDMASTER_MODEL, LANCER_MODEL, and SCENE_CANON.</step>
-      <step>Use these assignments consistently for all panels.</step>
+      <step>Look at all three reference images before drawing the first panel.</step>
+      <step>Image 1 is the Swordmaster sheet. Use it as SWORDMASTER_MODEL.</step>
+      <step>Image 2 is the Lancer sheet. Use it as LANCER_MODEL.</step>
+      <step>Image 0 shows the opening scene. Use it as SCENE_CANON.</step>
+      <step>Use the character sheets for faces, costumes, and proportions.</step>
+      <step>Use the same opening scene reference for the setting in every panel.</step>
     </identificationRules>
 
     <retrievalRules>
       <rule>Characters must match their model sheets exactly.</rule>
-      <rule>Environment must match the start scene exactly.</rule>
+      <rule>Match the setting to the opening scene.</rule>
       <rule>No new outfits, colors, or missing accessories.</rule>
-      <rule>Maintain perfect recognition continuity across all panels.</rule>
-      <rule>CRITICAL: Weapons are STATIC PROPS. Do not generate characters holding weapons unless specified.</rule>
-      <rule>CRITICAL: Swordmaster's hair is a high ponytail with long loose hair reaching the waist and flowing down the back.</rule>
+      <rule>Keep each character recognizable from one panel to the next.</rule>
+      <rule>Weapons stay where they rest unless the script calls for someone to hold one.</rule>
+      <rule>Swordmaster wears her hair in a high ponytail, with loose hair flowing down her back to her waist.</rule>
     </retrievalRules>
 
     <character id="SWORDMASTER">
@@ -34,7 +34,7 @@
       </hair>
       <props>
         <cup>same hand in every panel</cup>
-        <sword>leaning against the stone bench beside her, glowing blue, NOT held</sword>
+        <sword>glows blue and rests against the stone bench beside her</sword>
       </props>
       <positioning>
         <spatial>sitting on the left stone bench, facing right</spatial>
@@ -45,10 +45,10 @@
     <character id="LANCER">
       <demeanor>calm, attentive</demeanor>
       <props>
-        <spear>leaning against the wooden pillar or bench beside him, NOT held</spear>
+        <spear>rests against the wooden pillar or bench beside him</spear>
       </props>
       <positioning>
-        <spatial>sitting on the right mat/bench, facing left</spatial>
+        <spatial>sits on the mat or bench on the right, facing left</spatial>
         <orientation>faces SWORDMASTER</orientation>
       </positioning>
     </character>
@@ -86,7 +86,7 @@
     <panel id="1">
       <camera><shotType>medium</shotType><angle>eye level</angle><composition>over the shoulder from Lancer's perspective</composition></camera>
       <action>
-        <description>SWORDMASTER sits on the left bench. Her glowing blue sword leans against the bench beside her. She lifts her tea cup with aloof grace, posture composed.</description>
+        <description>SWORDMASTER sits on the left bench. Her glowing blue sword leans against the bench beside her. She calmly raises her teacup, looking a little distant.</description>
       </action>
       <dialogue>
         <line>Have you heard of a guy named Rogue?</line>
@@ -96,7 +96,7 @@
     <panel id="2">
       <camera><shotType>medium</shotType><angle>eye level</angle><composition>over the shoulder from Swordmaster's perspective</composition></camera>
       <action>
-        <description>LANCER sits on the right. His spear leans against the pillar beside him. He turns his head toward her, a subtle shift in his shoulders, looking attentive.</description>
+        <description>LANCER sits on the right. His spear leans against the pillar beside him. He turns toward her to listen, shifting his shoulders slightly.</description>
       </action>
       <dialogue>
         <line>It rings a bell. What happened?</line>
@@ -104,9 +104,9 @@
     </panel>
 
     <panel id="3">
-      <camera><shotType>closeup</shotType><angle>three quarter</angle><composition>focus on SWORDMASTER</composition></camera>
+      <camera><shotType>closeup</shotType><angle>¾ view</angle><composition>focus on SWORDMASTER</composition></camera>
       <action>
-        <description>Close up on SWORDMASTER. She exhales a quiet amused breath, cup near her lips. Her bangs cover her right eye.</description>
+        <description>Frame SWORDMASTER’s face. She holds the cup near her lips and lets out a quiet, amused breath. Her bangs cover her right eye.</description>
       </action>
       <dialogue>
         <line>He’s been giving himself a whole list of titles:</line>
@@ -114,9 +114,9 @@
     </panel>
 
     <panel id="4">
-      <camera><shotType>medium</shotType><angle>three quarter</angle><composition>wide shot showing both characters and the table</composition></camera>
+      <camera><shotType>medium</shotType><angle>¾ view</angle><composition>wide shot showing both characters and the table</composition></camera>
       <action>
-        <description>SWORDMASTER gestures lightly with her free hand, controlled and deliberate. LANCER watches her. The tea set sits on the stone table between them.</description>
+        <description>SWORDMASTER makes a small, deliberate gesture with her free hand. LANCER watches her. The tea set sits on the stone table between them.</description>
       </action>
       <dialogue>
         <line>“The OG of the Knight Gang.”</line>

@@ -2,7 +2,7 @@
   "title": "SWORDMASTER and LANCER Rogue Conversation",
   "duration": "10 seconds",
   "aspect_ratio": "4:3",
-  "style": "grounded cinematic realism, Nolan influenced",
+  "style": "cinematic realism in the style of Christopher Nolan",
 
   "global_requirements": {
     "analyze_images": true,
@@ -50,8 +50,8 @@
   "shot_sequence": [
     {
       "shot": "Shot One",
-      "camera": "medium, eye level",
-      "action": "SWORDMASTER seated exactly as in SCENE_CANON, lifting cup",
+      "camera": "medium shot at eye level",
+      "action": "SWORDMASTER lifts her cup from the seated position shown in SCENE_CANON.",
       "dialogue": "Have you heard of a guy named Rogue?",
       "markers": {
         "right_eye_covered": true,
@@ -61,15 +61,15 @@
     },
     {
       "shot": "Shot Two",
-      "camera": "medium, eye level",
+      "camera": "medium shot at eye level",
       "action": "LANCER turns toward SWORDMASTER",
       "dialogue": "No. What happened?",
       "markers": {}
     },
     {
       "shot": "Shot Three",
-      "camera": "closeup, three quarter",
-      "action": "SWORDMASTER with cup near lips",
+      "camera": "close view of the face at a ¾ angle",
+      "action": "SWORDMASTER holds the cup near her lips.",
       "dialogue": "He's been giving himself a whole list of titles.",
       "markers": {
         "right_eye_covered": true,
@@ -79,8 +79,8 @@
     },
     {
       "shot": "Shot Four",
-      "camera": "medium, three quarter",
-      "action": "SWORDMASTER gestures with free hand",
+      "camera": "medium shot at a ¾ angle",
+      "action": "SWORDMASTER gestures with her free hand.",
       "dialogue": "The OG of the Knight Gang. The true believer of Interdimensionalism. Representative of the House of Knight. I could throw out these posh phrases all day.",
       "markers": {
         "right_eye_covered": true,
@@ -92,9 +92,9 @@
 
   "segment_metadata": {
     "segment_one": {
-      "setting": "monastery tea room, afternoon, serene and muted, props include tea cup, low table, traditional seating",
-      "camera": "medium closeup, fifty millimeter lens, centered with slight dutch angle, slow push in, shallow focus on visible eye and hair clip, rule of thirds composition",
-      "lighting": "soft window light from the left, minimal fill, rim light on hair, low key",
+      "setting": "A quiet monastery tea room in the afternoon, with muted colors, a teacup, a low table, and traditional seating.",
+      "camera": "Frame a medium close view with a 50 mm lens and a slight Dutch tilt. Move slowly closer. Center the subject and use the rule of thirds to place her visible eye and hair clip in shallow focus.",
+      "lighting": "Use soft window light from the left, little fill, and a rim of light on the hair. Keep the overall lighting subdued.",
       "dialogue_delivery": "“Have you heard of a guy named Rogue?” delivered in a measured and aloof tone",
       "aspect_ratio": "4:3",
       "duration": "10 seconds"
