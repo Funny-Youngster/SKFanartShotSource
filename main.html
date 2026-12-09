@@ -9,18 +9,18 @@
     <title>SKFanartShotSource · Soul Knight Production Archive</title>
     <meta
       name="description"
-      content="Model sheets, story frames, and prompt modules for Soul Knight fan cinema. Thirty five character sheets, fourteen scene plates, nineteen prompt and specification files, kept under version control."
+      content="Browse 38 character sheets, 14 scene images, 19 prompts and specifications, four video takes, and a dialogue script for Soul Knight fan productions."
     />
     <meta name="theme-color" content="#08090B" />
     <meta property="og:title" content="SKFanartShotSource" />
     <meta
       property="og:description"
-      content="A working archive for Soul Knight fan cinema. Model sheets, scene plates, and the prompt library that keeps a cast looking like itself."
+      content="Browse the cast sheets, artwork, and prompt files behind Soul Knight fan comics and films."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:image"
-      content="the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_spotlight_entrance.png"
+      content="the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_spotlight_entrance.jpeg"
     />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -31,22 +31,17 @@
     />
 
     <style>
-      /* ==========================================================================
-   SKFanartShotSource
-   Design system: ink ground, jade and gold accents drawn from the artwork,
-   Cormorant Garamond for display, Inter for interface, JetBrains Mono for
-   verbatim source excerpts.
-   ========================================================================== */
+      /* Cormorant Garamond is used for headings, Inter for controls, and JetBrains Mono for source excerpts. */
 
       :root {
-        /* Ground */
+        /* Background colors */
         --ink-950: #08090b;
         --ink-900: #0b0d10;
         --ink-850: #101318;
         --ink-800: #151920;
         --ink-750: #1c212a;
 
-        /* Accents pulled from the plates: jade sash, gold hilt, cinnabar tassel */
+        /* Accent colors come from the jade sash, gold hilt, and cinnabar tassel in the artwork. */
         --jade: #43b393;
         --jade-lit: #7ad9bd;
         --jade-deep: #1d6b58;
@@ -54,13 +49,13 @@
         --gold-lit: #e7cd8e;
         --cinnabar: #b0392c;
 
-        /* Type */
+        /* Text colors */
         --paper: #ece7dd;
         --paper-dim: #a9b0b6;
         --paper-faint: #6f767e;
         --paper-ghost: #4b5158;
 
-        /* Structure */
+        /* Borders */
         --rule: rgba(236, 231, 221, 0.1);
         --rule-lit: rgba(236, 231, 221, 0.2);
         --gold-rule: rgba(200, 163, 80, 0.28);
@@ -103,7 +98,7 @@
         text-rendering: optimizeLegibility;
       }
 
-      /* Warm film grain over the whole page, very faint */
+      /* A faint layer of grain covers the page. */
       body::after {
         content: "";
         position: fixed;
@@ -142,7 +137,7 @@
         outline-offset: 3px;
       }
 
-      /* ---------- Scroll progress -------------------------------------------- */
+      /* Scroll progress */
       .rail {
         position: fixed;
         top: 0;
@@ -165,7 +160,7 @@
         transform-origin: left;
       }
 
-      /* ---------- Top bar ------------------------------------------------------ */
+      /* Top bar */
       .topbar {
         position: fixed;
         top: 0;
@@ -246,7 +241,7 @@
         }
       }
 
-      /* ---------- Hero --------------------------------------------------------- */
+      /* Opening image and title */
       .hero {
         position: relative;
         min-height: 100svh;
@@ -403,7 +398,7 @@
         background: var(--jade-lit);
       }
 
-      /* Stat rail */
+      /* Collection counts */
       .stats {
         display: grid;
         grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -424,7 +419,7 @@
         line-height: 1;
         color: var(--jade-lit);
         letter-spacing: -0.02em;
-        /* Cormorant defaults to oldstyle figures; force lining so 1 is not read as I */
+        /* Lining numerals make the digit 1 easier to distinguish from a capital I. */
         font-variant-numeric: lining-nums tabular-nums;
         font-feature-settings:
           "lnum" 1,
@@ -470,7 +465,7 @@
         }
       }
 
-      /* ---------- Section frame ------------------------------------------------ */
+      /* Section frame */
       .shell {
         max-width: var(--shell);
         margin: 0 auto;
@@ -522,7 +517,7 @@
         margin-bottom: 1.2rem;
       }
 
-      /* ---------- Premise ------------------------------------------------------ */
+      /* Archive introduction */
       .premise {
         display: grid;
         grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
@@ -589,7 +584,7 @@
         max-width: 46ch;
       }
 
-      /* ---------- Plates (images) --------------------------------------------- */
+      /* Gallery images */
       .plate {
         position: relative;
         display: block;
@@ -683,7 +678,7 @@
         margin-bottom: 0.55rem;
       }
 
-      /* ---------- Comic layout ------------------------------------------------- */
+      /* Comic layout */
       .comic-grid {
         display: grid;
         grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -763,7 +758,7 @@
         line-height: 1.65;
       }
 
-      /* ---------- Scene: shot list + filmstrip --------------------------------- */
+      /* Shot list and filmstrip */
       .scene-split {
         display: grid;
         grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
@@ -913,8 +908,7 @@
       .take:hover {
         border-color: var(--gold-rule);
       }
-      /* Takes carry mixed source ratios (one 16:9, three 4:3). Contain keeps
-         every take's real framing intact rather than cropping it to match. */
+      /* Keep the whole frame visible in each video player. */
       .take video {
         width: 100%;
         aspect-ratio: 4/3;
@@ -945,7 +939,7 @@
         padding: 0.2rem 0.5rem;
       }
 
-      /* ---------- Pantheon ----------------------------------------------------- */
+      /* Pantheon */
       .pantheon-lead {
         display: grid;
         grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
@@ -981,7 +975,7 @@
         color: var(--paper);
       }
 
-      /* ---------- Cast gallery ------------------------------------------------- */
+      /* Cast gallery */
       .tabs {
         display: flex;
         flex-wrap: wrap;
@@ -1052,7 +1046,7 @@
         font-size: 1.2rem;
       }
 
-      /* ---------- Prompt library ---------------------------------------------- */
+      /* Prompt library */
       .reader {
         display: grid;
         grid-template-columns: minmax(0, 0.62fr) minmax(0, 1.38fr);
@@ -1204,6 +1198,10 @@
       .reader-view code {
         white-space: pre;
       }
+      #doc-walk code,
+      #doc-parse code {
+        white-space: pre-wrap;
+      }
       .t {
         color: var(--jade);
       } /* tag or key */
@@ -1217,7 +1215,7 @@
         color: var(--cinnabar);
       } /* emphasis */
 
-      /* ---------- Repository map ---------------------------------------------- */
+      /* Repository map */
       .map {
         display: grid;
         gap: 1px;
@@ -1270,7 +1268,7 @@
         }
       }
 
-      /* ---------- Closing ------------------------------------------------------ */
+      /* Closing section */
       .closing {
         text-align: center;
         padding-block: clamp(6rem, 14vh, 11rem);
@@ -1362,7 +1360,7 @@
         line-height: 1.7;
       }
 
-      /* ---------- Lightbox ----------------------------------------------------- */
+      /* Lightbox */
       .lightbox {
         position: fixed;
         inset: 0;
@@ -1461,7 +1459,7 @@
         }
       }
 
-      /* ---------- Small screens ------------------------------------------------ */
+      /* Small screens */
       @media (max-width: 620px) {
         .hero {
           min-height: auto;
@@ -1518,7 +1516,7 @@
         }
       }
 
-      /* ---------- Reveal ------------------------------------------------------- */
+      /* Section transitions */
       .rv {
         opacity: 0;
         transform: translateY(18px);
@@ -1573,12 +1571,12 @@
     </header>
 
     <main id="top">
-      <!-- ===================== HERO ===================== -->
+      <!-- Hero -->
       <section class="hero">
         <div class="hero-plate">
           <img
-            src="the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_spotlight_entrance.png"
-            alt="The Pantheon of Three walking a red carpet under volumetric backlight"
+            src="the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_spotlight_entrance.jpeg"
+            alt="The three characters walk down a red carpet with light streaming from behind them"
             fetchpriority="high"
             decoding="async"
           />
@@ -1591,8 +1589,9 @@
             SKFanart<wbr /><span class="accent">ShotSource</span>
           </h1>
           <p class="hero-lede">
-            Model sheets, story plates, and the prompt library that keeps a cast
-            looking like itself in every shot.
+            Explore the model sheets, artwork, and prompts behind three Soul
+            Knight casts, from a conversation over tea to a walk down the red
+            carpet.
           </p>
 
           <div class="hero-actions">
@@ -1609,7 +1608,7 @@
           </div>
 
           <div class="stats">
-            <div class="stat"><b>35</b><i>Model sheets</i></div>
+            <div class="stat"><b>38</b><i>Model sheets</i></div>
             <div class="stat"><b>14</b><i>Scene plates</i></div>
             <div class="stat"><b>19</b><i>Prompt files</i></div>
             <div class="stat"><b>04</b><i>Video takes</i></div>
@@ -1619,66 +1618,63 @@
         <div class="scroll-hint">Scroll</div>
       </section>
 
-      <!-- ===================== 01 PREMISE ===================== -->
+      <!-- Premise -->
       <section class="band" id="premise">
         <div class="shell">
           <div class="head rv">
             <div class="idx">01</div>
             <div>
               <p class="kicker">Why this exists</p>
-              <h2>A cast that <em>holds its shape</em></h2>
+              <h2>Keeping a character <em>recognizable</em></h2>
             </div>
           </div>
 
           <div class="premise">
             <div class="rv">
               <p class="premise-lede">
-                Generated characters drift. Hair loses a hand of length between
-                panels, a sash forgets its trim, someone gains two inches the
-                moment the camera moves. This archive exists to
-                <span class="lit">stop the drift</span> before it reaches the
-                render.
+                Swordmaster’s bangs cover her right eye. A
+                <span class="lit">pale green clip</span> holds them in place.
+                When the camera cuts back to her from Lancer, the clip is still
+                visible.
               </p>
               <div class="premise-body">
                 <p>
-                  The model sheets are the reference for character appearance;
-                  some characters have more than one sheet or version. The
-                  prompts call for fidelity to those sheets and reject
-                  substitutions.
+                  Each character has a model sheet that shows the face,
+                  clothing, and proportions from several angles. When a
+                  character has two versions, choose the sheet that fits the
+                  scene.
                 </p>
                 <p>
-                  What follows is the working set behind three casts: the Knight
-                  Gang, the Tao Gang, and the Pantheon of Three. Finished
-                  plates, the frames between them, the takes that were cut, and
-                  the source files that produced all of it.
+                  The archive follows the Knight Gang, the Tao Gang, and the
+                  Pantheon of Three. You can compare their sheets with the
+                  finished artwork and open the prompts that describe each shot.
                 </p>
               </div>
             </div>
 
             <div class="tenets rv">
               <article class="tenet" data-n="i.">
-                <h3>Sheet authority</h3>
+                <h3>Start with the model sheet</h3>
                 <p>
-                  The model sheets are the sole reference for every visual
-                  attribute. Nothing reaches a render unless it appears on the
-                  sheet first, and no detail is invented, altered, or quietly
-                  dropped.
+                  Use the selected sheet for every visible character detail,
+                  including the shape of a collar, the color of a sash, and the
+                  length of a ponytail.
                 </p>
               </article>
               <article class="tenet" data-n="ii.">
-                <h3>Locked continuity</h3>
+                <h3>Match the previous frame</h3>
                 <p>
-                  Retrieval anchors hold appearance, environment, lighting
-                  direction, and eye level steady from one panel to the next.
-                  Weapons stay static props unless a shot calls for them.
+                  Check the previous frame for the light, the actors’ eye level,
+                  and the position of each prop. A weapon resting against a
+                  bench stays there until the script calls for someone to pick
+                  it up.
                 </p>
               </article>
               <article class="tenet" data-n="iii.">
-                <h3>Read in the open</h3>
+                <h3>Trace a revision</h3>
                 <p>
-                  Costume revisions arrive as commits and pull requests, so the
-                  canon carries a history you can read rather than a folder of
-                  files named final and final two.
+                  The commit history records changes to the artwork and prompts.
+                  Look up a sheet there to see when a costume or pose changed.
                 </p>
               </article>
             </div>
@@ -1686,7 +1682,7 @@
         </div>
       </section>
 
-      <!-- ===================== 02 COMIC ===================== -->
+      <!-- Comic -->
       <section class="band" id="comic">
         <div class="shell">
           <div class="head rv">
@@ -1697,10 +1693,9 @@
               </p>
               <h2>The Tao Gang <em>meetup</em></h2>
               <p class="sub">
-                Tea, gossip, and a reputation that arrives well ahead of its
-                owner. Three finished plates, each carrying the same continuity
-                locks: her right eye behind her bangs, the pale green clip
-                visible, both weapons resting where they were left.
+                Rogue’s reputation reaches the garden before he does. Across
+                three comic plates, Swordmaster and Lancer trade stories over
+                tea before Airbender arrives with their guest.
               </p>
             </div>
           </div>
@@ -1712,7 +1707,7 @@
                 data-lb
                 data-src="tao_gang_meetup_comic_assets/tao_gang_meetup_comic_images/Rogue%27s%20Reputation%20Over%20Tea.png"
                 data-title="Rogue's Reputation Over Tea"
-                data-file="tao_gang_meetup_comic_assets/tao_gang_meetup_comic_images/"
+                data-file="tao_gang_meetup_comic_assets/tao_gang_meetup_comic_images/Rogue's Reputation Over Tea.png"
               >
                 <img
                   src="tao_gang_meetup_comic_assets/tao_gang_meetup_comic_images/Rogue%27s%20Reputation%20Over%20Tea.png"
@@ -1726,15 +1721,20 @@
                 <div class="figure-index">Plate 01</div>
                 <h4>Rogue's Reputation Over Tea</h4>
                 <p>
-                  She raises her cup and asks whether he has heard of a man
-                  called Rogue. Her glowing blade stays leaning on the stone
-                  bench beside her. It is never held.
+                  Swordmaster raises her cup and asks Lancer whether he has
+                  heard of Rogue. Her glowing sword rests against the stone
+                  bench.
                 </p>
               </figcaption>
             </figure>
 
             <div class="script rv">
-              <div class="label">scene_dialogue_text / dialogue.txt</div>
+              <div class="label">
+                <a
+                  href="scene_introduce_rogue_to_tao_gang/scene_dialogue_text/dialogue.txt"
+                  >scene_dialogue_text / dialogue.txt</a
+                >
+              </div>
 
               <div class="line">
                 <div class="who">Swordmaster</div>
@@ -1749,21 +1749,21 @@
               <div class="line">
                 <div class="who">Swordmaster</div>
                 <div class="said">
-                  He has been giving himself a whole list of titles.
+                  He’s been giving himself a whole list of titles.
                   <span class="q">“The OG of the Knight Gang.”</span>
                   <span class="q"
                     >“The true believer of Interdimensionalism.”</span
                   >
                   <span class="q"
-                    >“Representative of the House of Knight.”</span
+                    >“The representative of the House of Knight.”</span
                   >
                 </div>
               </div>
 
               <p class="note">
-                Delivered in English with an Asian American reading. The line is
-                locked at the script level and is never translated or reworded
-                downstream.
+                The scene calls for the actors to speak these lines in English
+                with an Asian American delivery. Open the script to read the
+                rest of their conversation.
               </p>
             </div>
 
@@ -1773,7 +1773,7 @@
                 data-lb
                 data-src="tao_gang_meetup_comic_assets/tao_gang_meetup_comic_images/Rogue%27s%20Arrival%20Foretold.png"
                 data-title="Rogue's Arrival Foretold"
-                data-file="tao_gang_meetup_comic_assets/tao_gang_meetup_comic_images/"
+                data-file="tao_gang_meetup_comic_assets/tao_gang_meetup_comic_images/Rogue's Arrival Foretold.png"
               >
                 <img
                   src="tao_gang_meetup_comic_assets/tao_gang_meetup_comic_images/Rogue%27s%20Arrival%20Foretold.png"
@@ -1787,9 +1787,9 @@
                 <div class="figure-index">Plate 02</div>
                 <h4>Rogue's Arrival Foretold</h4>
                 <p>
-                  The Lancer places the name. He remembers who pulled the
-                  Airbender back from the Abyss of Turbid Qi, and finds he
-                  respects the man underneath the titles.
+                  Lancer remembers Rogue as the man who pulled Airbender out of
+                  the Abyss of Turbid Qi. That rescue matters more to him than
+                  any of Rogue’s titles.
                 </p>
               </figcaption>
             </figure>
@@ -1800,7 +1800,7 @@
                 data-lb
                 data-src="tao_gang_meetup_comic_assets/tao_gang_meetup_comic_images/Inter%E2%80%91Dimensionalism%20in%20the%20Quiet%20Garden.png"
                 data-title="Interdimensionalism in the Quiet Garden"
-                data-file="tao_gang_meetup_comic_assets/tao_gang_meetup_comic_images/"
+                data-file="tao_gang_meetup_comic_assets/tao_gang_meetup_comic_images/Inter‑Dimensionalism in the Quiet Garden.png"
               >
                 <img
                   src="tao_gang_meetup_comic_assets/tao_gang_meetup_comic_images/Inter%E2%80%91Dimensionalism%20in%20the%20Quiet%20Garden.png"
@@ -1814,9 +1814,9 @@
                 <div class="figure-index">Plate 03</div>
                 <h4>Interdimensionalism in the Quiet Garden</h4>
                 <p>
-                  The Airbender and the Rogue step in together at matching eye
-                  level, staged so neither reads as the taller of the two on
-                  level ground.
+                  Airbender brings Rogue into the garden to meet his friends.
+                  They stand on level ground, with their eyes at the same
+                  height.
                 </p>
               </figcaption>
             </figure>
@@ -1824,7 +1824,7 @@
         </div>
       </section>
 
-      <!-- ===================== 03 SCENE ===================== -->
+      <!-- Scene -->
       <section class="band" id="scene">
         <div class="shell">
           <div class="head rv">
@@ -1835,10 +1835,10 @@
               </p>
               <h2>Talk About <em>the Rogue</em></h2>
               <p class="sub">
-                A monastery tea room, afternoon light from the left, cut as
-                three continuous segments. The folder carries the opening
-                frames, the transition frames that hand one shot to the next,
-                the closing frame, and four takes that never made it in.
+                Afternoon light falls across the tea table from the left. The
+                conversation unfolds in three segments. Follow it through the
+                opening, transition, and closing frames, or watch one of the
+                four unused takes.
               </p>
             </div>
           </div>
@@ -1848,33 +1848,33 @@
               <article class="shot">
                 <div class="seg">01</div>
                 <div>
-                  <h4>Medium · Eye level</h4>
+                  <h4>Medium shot at eye level</h4>
                   <p>
-                    She sits and lifts her cup. The camera pushes in slowly on a
-                    shallow plane, focus resting on her visible eye and the
-                    clip, composition balanced on thirds.
+                    Swordmaster lifts her cup. The camera moves slowly closer,
+                    keeping her visible eye and hair clip in focus as the
+                    background softens.
                   </p>
                 </div>
               </article>
               <article class="shot">
                 <div class="seg">02</div>
                 <div>
-                  <h4>Closeup · 85mm</h4>
+                  <h4>Close view with an 85 mm lens</h4>
                   <p>
-                    He turns toward her, static frame carrying a faint handheld
-                    tremor. It opens out to a three quarter at 50mm as his tone
-                    moves from doubt to respect.
+                    Lancer turns toward Swordmaster. The camera holds on his
+                    face with a slight tremor, then widens to a 50 mm view as
+                    his doubt gives way to respect.
                   </p>
                 </div>
               </article>
               <article class="shot">
                 <div class="seg">03</div>
                 <div>
-                  <h4>Closeup · 85mm prime</h4>
+                  <h4>Close view with an 85 mm prime lens</h4>
                   <p>
-                    A slow tilt follows the cup down to the table. She sets the
-                    meeting, and the scene closes on the weight a Taoist puts
-                    behind the word champion.
+                    The camera follows Swordmaster’s cup down to the table, then
+                    returns to her face. She tells Lancer that Rogue is coming
+                    to the monastery.
                   </p>
                 </div>
               </article>
@@ -1883,7 +1883,7 @@
             <div class="rv">
               <div class="strip-head">
                 <span class="kicker" style="margin: 0">Scene frames</span>
-                <span class="n">06 · drag to scan</span>
+                <span class="n">06 · scroll to see more</span>
               </div>
               <div class="strip-wrap">
                 <div class="strip">
@@ -1893,7 +1893,7 @@
                       data-lb
                       data-src="scene_introduce_rogue_to_tao_gang/scene_opening_frames/Talk%20About%20the%20Rogue%20-%20Opening%20Scene.png"
                       data-title="Opening Scene"
-                      data-file="scene_opening_frames/"
+                      data-file="scene_introduce_rogue_to_tao_gang/scene_opening_frames/Talk About the Rogue - Opening Scene.png"
                     >
                       <img
                         src="scene_introduce_rogue_to_tao_gang/scene_opening_frames/Talk%20About%20the%20Rogue%20-%20Opening%20Scene.png"
@@ -1913,7 +1913,7 @@
                       data-lb
                       data-src="scene_introduce_rogue_to_tao_gang/scene_opening_frames/tea_chat_between_sword_master_and_lancer.png"
                       data-title="Tea Chat"
-                      data-file="scene_opening_frames/"
+                      data-file="scene_introduce_rogue_to_tao_gang/scene_opening_frames/tea_chat_between_sword_master_and_lancer.png"
                     >
                       <img
                         src="scene_introduce_rogue_to_tao_gang/scene_opening_frames/tea_chat_between_sword_master_and_lancer.png"
@@ -1931,11 +1931,11 @@
                       data-lb
                       data-src="scene_introduce_rogue_to_tao_gang/scene_opening_frames/Lancer%27s%20Opinion%20on%20Rogue%20-%20Opening%20Frame.jpeg"
                       data-title="Lancer's Opinion on Rogue"
-                      data-file="scene_opening_frames/"
+                      data-file="scene_introduce_rogue_to_tao_gang/scene_opening_frames/Lancer's Opinion on Rogue - Opening Frame.jpeg"
                     >
                       <img
                         src="scene_introduce_rogue_to_tao_gang/scene_opening_frames/Lancer%27s%20Opinion%20on%20Rogue%20-%20Opening%20Frame.jpeg"
-                        alt="Opening frame for the Lancer reply"
+                        alt="Opening frame for Lancer’s reply to Swordmaster"
                         loading="lazy"
                         decoding="async"
                       /><span class="corner"></span>
@@ -1951,7 +1951,7 @@
                       data-lb
                       data-src="scene_introduce_rogue_to_tao_gang/scene_transition_frames/swordmaster-critical-shot.jpg"
                       data-title="Swordmaster, critical shot"
-                      data-file="scene_transition_frames/"
+                      data-file="scene_introduce_rogue_to_tao_gang/scene_transition_frames/swordmaster-critical-shot.jpg"
                     >
                       <img
                         src="scene_introduce_rogue_to_tao_gang/scene_transition_frames/swordmaster-critical-shot.jpg"
@@ -1971,7 +1971,7 @@
                       data-lb
                       data-src="scene_introduce_rogue_to_tao_gang/scene_transition_frames/lancer-critical-shot.jpg"
                       data-title="Lancer, critical shot"
-                      data-file="scene_transition_frames/"
+                      data-file="scene_introduce_rogue_to_tao_gang/scene_transition_frames/lancer-critical-shot.jpg"
                     >
                       <img
                         src="scene_introduce_rogue_to_tao_gang/scene_transition_frames/lancer-critical-shot.jpg"
@@ -1991,7 +1991,7 @@
                       data-lb
                       data-src="scene_introduce_rogue_to_tao_gang/scene_closing_frames/Talk%20About%20the%20Rogue%20%E2%80%93%20Closing%20Scene.png"
                       data-title="Closing Scene"
-                      data-file="scene_closing_frames/"
+                      data-file="scene_introduce_rogue_to_tao_gang/scene_closing_frames/Talk About the Rogue – Closing Scene.png"
                     >
                       <img
                         src="scene_introduce_rogue_to_tao_gang/scene_closing_frames/Talk%20About%20the%20Rogue%20%E2%80%93%20Closing%20Scene.png"
@@ -2017,7 +2017,7 @@
                 data-lb
                 data-src="scene_introduce_rogue_to_tao_gang/scene_opening_frames/SWORDMASTER_LANCER_Rogue_Conversation_Unused.png"
                 data-title="Unused opening variant"
-                data-file="scene_opening_frames/SWORDMASTER_LANCER_Rogue_Conversation_Unused.png"
+                data-file="scene_introduce_rogue_to_tao_gang/scene_opening_frames/SWORDMASTER_LANCER_Rogue_Conversation_Unused.png"
               >
                 <img
                   src="scene_introduce_rogue_to_tao_gang/scene_opening_frames/SWORDMASTER_LANCER_Rogue_Conversation_Unused.png"
@@ -2038,7 +2038,7 @@
 
           <div class="rv">
             <p class="kicker" style="margin-bottom: 1.4rem">
-              Takes held back from the cut
+              Unused video takes
             </p>
             <div class="takes">
               <div class="take">
@@ -2093,7 +2093,7 @@
         </div>
       </section>
 
-      <!-- ===================== 04 PANTHEON ===================== -->
+      <!-- Pantheon -->
       <section class="band" id="pantheon">
         <div class="shell">
           <div class="head rv">
@@ -2102,10 +2102,9 @@
               <p class="kicker">Key art · the_pantheon_of_three</p>
               <h2>The Pantheon <em>of Three</em></h2>
               <p class="sub">
-                Costume Prince leads at the front plane. Warliege and Trickster
-                share the plane behind him. All three stand at the same height
-                with aligned eye levels, walking one red carpet under volumetric
-                backlight.
+                Costume Prince leads the procession down the red carpet, with
+                Warliege on the left and Trickster on the right. Warm light from
+                high in the stone hall catches the edges of their capes.
               </p>
             </div>
           </div>
@@ -2115,12 +2114,12 @@
               <a
                 class="plate"
                 data-lb
-                data-src="the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_spotlight_entrance.png"
+                data-src="the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_spotlight_entrance.jpeg"
                 data-title="Spotlight Entrance"
-                data-file="the_pantheon_of_three_scene_renders/"
+                data-file="the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_spotlight_entrance.jpeg"
               >
                 <img
-                  src="the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_spotlight_entrance.png"
+                  src="the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_spotlight_entrance.jpeg"
                   alt="The three walking forward on a red carpet through a grand hall"
                   loading="lazy"
                   decoding="async"
@@ -2139,7 +2138,7 @@
                   data-lb
                   data-src="the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_background_setting.png"
                   data-title="Background Setting"
-                  data-file="the_pantheon_of_three_scene_renders/"
+                  data-file="the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_background_setting.png"
                 >
                   <img
                     src="the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_background_setting.png"
@@ -2157,15 +2156,18 @@
               <div class="spec" style="margin-top: 1.8rem">
                 <dl>
                   <dt>Format</dt>
-                  <dd>Horizontal, 4:3, three quarters view</dd>
-                  <dt>Depth</dt>
+                  <dd>Landscape in 4:3, viewed from a slight angle</dd>
+                  <dt>Formation</dt>
                   <dd>
-                    Costume Prince on level one, the other two on level two
+                    A shallow arc, with Costume Prince at most half a step ahead
                   </dd>
                   <dt>Light</dt>
-                  <dd>Strong backlight with volumetric rays, cinematic haze</dd>
-                  <dt>Hands</dt>
-                  <dd>Five separated fingers, hard override on every panel</dd>
+                  <dd>
+                    Strong light from behind the trio, with rays visible in the
+                    haze
+                  </dd>
+                  <dt>Height</dt>
+                  <dd>185 cm for each character</dd>
                 </dl>
               </div>
             </div>
@@ -2176,12 +2178,12 @@
               <a
                 class="plate sheet"
                 data-lb
-                data-src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/costume_prince_model_sheet.jpeg"
+                data-src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/costume_prince_model_sheet.jpg"
                 data-title="Costume Prince"
-                data-file="the_pantheon_of_three_model_sheets/costume_prince_model_sheet.jpeg"
+                data-file="the_pantheon_of_three/the_pantheon_of_three_model_sheets/costume_prince_model_sheet.jpg"
               >
                 <img
-                  src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/costume_prince_model_sheet.jpeg"
+                  src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/costume_prince_model_sheet.jpg"
                   alt="Costume Prince model sheet"
                   loading="lazy"
                   decoding="async"
@@ -2189,19 +2191,39 @@
               </a>
               <figcaption class="caption">
                 <h4>Costume Prince</h4>
-                <div class="meta">costume_prince_model_sheet.jpeg</div>
+                <div class="meta">costume_prince_model_sheet.jpg</div>
               </figcaption>
             </figure>
             <figure>
               <a
                 class="plate sheet"
                 data-lb
-                data-src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/warliege_model_sheet.png"
-                data-title="Warliege"
-                data-file="the_pantheon_of_three_model_sheets/warliege_model_sheet.png"
+                data-src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/costume_prince_model_sheet_2.jpeg"
+                data-title="Costume Prince, second pass"
+                data-file="the_pantheon_of_three/the_pantheon_of_three_model_sheets/costume_prince_model_sheet_2.jpeg"
               >
                 <img
-                  src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/warliege_model_sheet.png"
+                  src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/costume_prince_model_sheet_2.jpeg"
+                  alt="Costume Prince model sheet, second pass"
+                  loading="lazy"
+                  decoding="async"
+                /><span class="corner"></span>
+              </a>
+              <figcaption class="caption">
+                <h4>Costume Prince, second pass</h4>
+                <div class="meta">costume_prince_model_sheet_2.jpeg</div>
+              </figcaption>
+            </figure>
+            <figure>
+              <a
+                class="plate sheet"
+                data-lb
+                data-src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/warliege_model_sheet.jpeg"
+                data-title="Warliege"
+                data-file="the_pantheon_of_three/the_pantheon_of_three_model_sheets/warliege_model_sheet.jpeg"
+              >
+                <img
+                  src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/warliege_model_sheet.jpeg"
                   alt="Warliege model sheet"
                   loading="lazy"
                   decoding="async"
@@ -2209,7 +2231,7 @@
               </a>
               <figcaption class="caption">
                 <h4>Warliege</h4>
-                <div class="meta">warliege_model_sheet.png</div>
+                <div class="meta">warliege_model_sheet.jpeg</div>
               </figcaption>
             </figure>
             <figure>
@@ -2218,7 +2240,7 @@
                 data-lb
                 data-src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/trickster_model_sheet.jpg"
                 data-title="Trickster"
-                data-file="the_pantheon_of_three_model_sheets/trickster_model_sheet.jpg"
+                data-file="the_pantheon_of_three/the_pantheon_of_three_model_sheets/trickster_model_sheet.jpg"
               >
                 <img
                   src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/trickster_model_sheet.jpg"
@@ -2236,12 +2258,12 @@
               <a
                 class="plate sheet"
                 data-lb
-                data-src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/trickster_model_sheet_2.png"
+                data-src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/trickster_model_sheet_2.jpeg"
                 data-title="Trickster, second pass"
-                data-file="the_pantheon_of_three_model_sheets/trickster_model_sheet_2.png"
+                data-file="the_pantheon_of_three/the_pantheon_of_three_model_sheets/trickster_model_sheet_2.jpeg"
               >
                 <img
-                  src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/trickster_model_sheet_2.png"
+                  src="the_pantheon_of_three/the_pantheon_of_three_model_sheets/trickster_model_sheet_2.jpeg"
                   alt="Trickster model sheet, second pass"
                   loading="lazy"
                   decoding="async"
@@ -2249,14 +2271,14 @@
               </a>
               <figcaption class="caption">
                 <h4>Trickster, second pass</h4>
-                <div class="meta">trickster_model_sheet_2.png</div>
+                <div class="meta">trickster_model_sheet_2.jpeg</div>
               </figcaption>
             </figure>
           </div>
         </div>
       </section>
 
-      <!-- ===================== 05 CAST ===================== -->
+      <!-- Cast -->
       <section class="band" id="cast">
         <div class="shell">
           <div class="head rv">
@@ -2265,9 +2287,8 @@
               <p class="kicker">Reference library</p>
               <h2>The <em>cast</em></h2>
               <p class="sub">
-                Thirty five sheets across three casts, each drawn as a full
-                turnaround so a prompt can be held to the front, both profiles,
-                and the back. Select any sheet to read it at full size.
+                The 38 model sheets show the three casts from several angles.
+                Select a sheet to see the full drawing and its filename.
               </p>
             </div>
           </div>
@@ -2284,7 +2305,7 @@
               aria-controls="p-knight"
               id="t-knight"
             >
-              Knight Gang<sup>20</sup>
+              Knight Gang<sup>22</sup>
             </button>
             <button
               class="tab"
@@ -2642,18 +2663,18 @@
                 <a
                   class="plate sheet"
                   data-lb
-                  data-src="KnightGangRefs/time_traveling_ninja_model_sheet.png"
+                  data-src="KnightGangRefs/time_traveling_ninja_model_sheet.jpg"
                   data-title="Time Traveling Ninja"
-                  data-file="KnightGangRefs/time_traveling_ninja_model_sheet.png"
+                  data-file="KnightGangRefs/time_traveling_ninja_model_sheet.jpg"
                   ><img
-                    src="KnightGangRefs/time_traveling_ninja_model_sheet.png"
+                    src="KnightGangRefs/time_traveling_ninja_model_sheet.jpg"
                     alt="Time Traveling Ninja model sheet"
                     loading="lazy"
                     decoding="async" /><span class="corner"></span
                 ></a>
                 <figcaption class="caption">
                   <h4>Time Traveling Ninja</h4>
-                  <div class="meta">time_traveling_ninja_model_sheet.png</div>
+                  <div class="meta">time_traveling_ninja_model_sheet.jpg</div>
                 </figcaption>
               </figure>
               <figure>
@@ -2674,6 +2695,42 @@
                   <div class="meta">
                     interdimensional_traveler_model_sheet.png
                   </div>
+                </figcaption>
+              </figure>
+              <figure>
+                <a
+                  class="plate sheet"
+                  data-lb
+                  data-src="KnightGangRefs/trapmaster_model_sheet.jpg"
+                  data-title="Trapmaster"
+                  data-file="KnightGangRefs/trapmaster_model_sheet.jpg"
+                  ><img
+                    src="KnightGangRefs/trapmaster_model_sheet.jpg"
+                    alt="Trapmaster model sheet"
+                    loading="lazy"
+                    decoding="async" /><span class="corner"></span
+                ></a>
+                <figcaption class="caption">
+                  <h4>Trapmaster</h4>
+                  <div class="meta">trapmaster_model_sheet.jpg</div>
+                </figcaption>
+              </figure>
+              <figure>
+                <a
+                  class="plate sheet"
+                  data-lb
+                  data-src="KnightGangRefs/miner_model_sheet.jpeg"
+                  data-title="Miner"
+                  data-file="KnightGangRefs/miner_model_sheet.jpeg"
+                  ><img
+                    src="KnightGangRefs/miner_model_sheet.jpeg"
+                    alt="Four views of Miner with her helmet and pickaxe. Three portraits below show her headlamp and blue hair."
+                    loading="lazy"
+                    decoding="async" /><span class="corner"></span
+                ></a>
+                <figcaption class="caption">
+                  <h4>Miner</h4>
+                  <div class="meta">miner_model_sheet.jpeg</div>
                 </figcaption>
               </figure>
             </div>
@@ -2728,18 +2785,18 @@
                 <a
                   class="plate sheet"
                   data-lb
-                  data-src="TaoGang_ModelSheets/lancer_model_sheet.png"
+                  data-src="TaoGang_ModelSheets/lancer_model_sheet.jpeg"
                   data-title="Lancer"
-                  data-file="TaoGang_ModelSheets/lancer_model_sheet.png"
+                  data-file="TaoGang_ModelSheets/lancer_model_sheet.jpeg"
                   ><img
-                    src="TaoGang_ModelSheets/lancer_model_sheet.png"
+                    src="TaoGang_ModelSheets/lancer_model_sheet.jpeg"
                     alt="Lancer model sheet"
                     loading="lazy"
                     decoding="async" /><span class="corner"></span
                 ></a>
                 <figcaption class="caption">
                   <h4>Lancer</h4>
-                  <div class="meta">lancer_model_sheet.png</div>
+                  <div class="meta">lancer_model_sheet.jpeg</div>
                 </figcaption>
               </figure>
               <figure>
@@ -2904,7 +2961,7 @@
                   data-lb
                   data-src="knight-gang-selfie-assets/knight-gang-selfie-images/knight-gang-founding-four-selfie.png"
                   data-title="The founding four"
-                  data-file="knight-gang-selfie-images/knight-gang-founding-four-selfie.png"
+                  data-file="knight-gang-selfie-assets/knight-gang-selfie-images/knight-gang-founding-four-selfie.png"
                 >
                   <img
                     src="knight-gang-selfie-assets/knight-gang-selfie-images/knight-gang-founding-four-selfie.png"
@@ -2916,9 +2973,9 @@
                 <figcaption class="caption">
                   <h4>The founding four</h4>
                   <p>
-                    Knight, Rogue, Wizard, and Assassin at arm's length in an
-                    empty room. One of them holds the camera, and the camera
-                    itself never enters the frame.
+                    Knight, Rogue, Wizard, and Assassin lean together in an
+                    empty room. One of them holds the camera just outside the
+                    frame.
                   </p>
                 </figcaption>
               </figure>
@@ -2928,11 +2985,11 @@
                   data-lb
                   data-src="no_discord_no_concord_assets/setting_reference_images/no_discord_no_concord.png"
                   data-title="No Discord, No Concord"
-                  data-file="setting_reference_images/no_discord_no_concord.png"
+                  data-file="no_discord_no_concord_assets/setting_reference_images/no_discord_no_concord.png"
                 >
                   <img
                     src="no_discord_no_concord_assets/setting_reference_images/no_discord_no_concord.png"
-                    alt="The Rogue charging the turbid Airbender among golden pyramids"
+                    alt="Rogue and Airbender confront each other among golden pyramids"
                     loading="lazy"
                     decoding="async"
                   /><span class="corner"></span>
@@ -2940,9 +2997,9 @@
                 <figcaption class="caption">
                   <h4>No Discord, No Concord</h4>
                   <p>
-                    The setting plate for a seven to eight second confrontation.
-                    Silver and red blades against turbid qi, staged among light
-                    gold Maya pyramids and coconut palms.
+                    Rogue and Airbender face each other among the golden Maya
+                    pyramids and coconut palms. The video prompt follows their
+                    encounter for seven to eight seconds.
                   </p>
                 </figcaption>
               </figure>
@@ -2951,18 +3008,18 @@
         </div>
       </section>
 
-      <!-- ===================== 06 PROMPTS ===================== -->
+      <!-- Prompts -->
       <section class="band" id="prompts">
         <div class="shell">
           <div class="head rv">
             <div class="idx">06</div>
             <div>
               <p class="kicker">Prompt library</p>
-              <h2>How a shot is <em>specified</em></h2>
+              <h2>Inside the <em>prompts</em></h2>
               <p class="sub">
-                Nineteen prompt and specification files describe rendering,
-                staging, and continuity. Select a source to read and copy an
-                excerpt.
+                The archive holds 19 prompts and specifications. Choose one of
+                the four excerpts here to read its directions, copy the passage,
+                or open the complete file.
               </p>
             </div>
           </div>
@@ -2975,7 +3032,7 @@
                 aria-selected="true"
                 data-doc="doc-authority"
               >
-                <b>Sheet authority</b>
+                <b>Character references</b>
                 <span>tao_gang_selfie_spec.json</span>
               </button>
 
@@ -2987,7 +3044,7 @@
               >
                 <b>Staging rules</b>
                 <span
-                  >the_pantheon_of_three_spotlight_walk_prompt_file.xml</span
+                  >the_pantheon_of_three_spotlight_walk_prompt_file.txt</span
                 >
               </button>
 
@@ -3027,75 +3084,61 @@
               <pre id="doc-authority"><code>    "model_sheet_authority": {
       "priority_level": "critical",
       "source_count": 7,
-      "authority_source": "Model sheets are the sole and exclusive reference for all visual attributes.",
+      "authority_source": "Use the model sheets as the only reference for how each character looks.",
       "restrictions": [
-        "Use the exact facial structure and features shown in the model sheets. No deviations.",
-        "Use the exact eye shapes and colors only. No substitutions.",
-        "Use the exact hair colors, lengths, styles, bangs, and accessories only. No alterations.",
-        "Use the exact clothing, fabrics, patterns, and armor only. No redesigns.",
-        "Use the exact color palettes only. No palette shifts.",
-        "Use the exact body proportions and height relationships only. No reinterpretation.",
-        "Use the exact unique identifiers only. No additions.",
-        "No invented, modified, or omitted details under any circumstances."
+        "Match each face to the shape and features on its sheet.",
+        "Keep each character’s eye shape and color.",
+        "Match the hair color, length, style, bangs, and accessories.",
+        "Copy the clothing, fabrics, patterns, and armor as drawn.",
+        "Use the same color palette as the sheet.",
+        "Keep the body proportions and relative heights shown.",
+        "Include only the distinguishing features on the sheet.",
+        "Reproduce every detail as drawn, without adding or leaving anything out."
       ],
       "retrieval_emphasis": [
-        "All visual attributes must be retrieved strictly and exclusively from the model sheets.",
-        "No attribute may appear unless it exists in the model sheets.",
-        "No hallucinated clothing, accessories, colors, features, or details.",
-        "Model sheet fidelity overrides all other instructions without exception."
+        "Check each visual detail against its model sheet.",
+        "Include a feature only if the sheet shows it.",
+        "Use only the clothes, accessories, colors, and features pictured there.",
+        "If another instruction conflicts with a sheet, follow the sheet."
       ]
     },</code></pre>
 
-              <pre id="doc-walk" hidden><code>  &lt;global_rules&gt;
-    &lt;five_finger_rule&gt;
-      &lt;rule&gt;All characters MUST have exactly five fingers on each hand.&lt;/rule&gt;
-      &lt;rule&gt;Each finger MUST be fully separated with correct anatomy.&lt;/rule&gt;
-      &lt;priority&gt;HARD_OVERRIDE&lt;/priority&gt;
-    &lt;/five_finger_rule&gt;
+              <pre id="doc-walk" hidden><code>SCENE AND FORMATION
 
-    &lt;depth_levels&gt;
-      &lt;costume_prince&gt;LEVEL_1&lt;/costume_prince&gt;
-      &lt;warliege&gt;LEVEL_2&lt;/warliege&gt;
-      &lt;trickster&gt;LEVEL_2&lt;/trickster&gt;
-      &lt;rule&gt;Warliege and Trickster share the same depth plane.&lt;/rule&gt;
-      &lt;rule&gt;Costume Prince overlaps both Level 2 characters.&lt;/rule&gt;
-    &lt;/depth_levels&gt;
+The trio walks toward the viewer on a continuous red carpet inside the entrance to a great stone hall. The occasion feels like the formal arrival of a sovereign and two trusted senior officials.
 
-    &lt;height&gt;All characters are 5_11 with aligned eye levels.&lt;/height&gt;</code></pre>
+Costume Prince walks in the center, at most half a step ahead. Warliege stays close on the left and Trickster on the right. Give both companions as much space and prominence in the picture as the prince. Their shoulders form a shallow arc.
+
+All three characters are exactly 185 centimeters tall and have natural adult proportions. Show their equal height even where their builds, headwear, or positions in the stride differ.</code></pre>
 
               <pre
                 id="doc-continuity"
                 hidden
               ><code>    &lt;identificationRules&gt;
-      &lt;step&gt;Analyze all three images before generating any panel.&lt;/step&gt;
-      &lt;step&gt;Identify the SWORDMASTER model sheet (Image 1).&lt;/step&gt;
-      &lt;step&gt;Identify the LANCER model sheet (Image 2).&lt;/step&gt;
-      &lt;step&gt;Identify the opening scene environment reference (Image 0).&lt;/step&gt;
-      &lt;step&gt;Assign them as SWORDMASTER_MODEL, LANCER_MODEL, and SCENE_CANON.&lt;/step&gt;
-      &lt;step&gt;Use these assignments consistently for all panels.&lt;/step&gt;
+      &lt;step&gt;Look at all three reference images before drawing the first panel.&lt;/step&gt;
+      &lt;step&gt;Image 1 is the Swordmaster sheet. Use it as SWORDMASTER_MODEL.&lt;/step&gt;
+      &lt;step&gt;Image 2 is the Lancer sheet. Use it as LANCER_MODEL.&lt;/step&gt;
+      &lt;step&gt;Image 0 shows the opening scene. Use it as SCENE_CANON.&lt;/step&gt;
+      &lt;step&gt;Use the character sheets for faces, costumes, and proportions.&lt;/step&gt;
+      &lt;step&gt;Use the same opening scene reference for the setting in every panel.&lt;/step&gt;
     &lt;/identificationRules&gt;</code></pre>
 
               <pre
                 id="doc-parse"
                 hidden
-              ><code>Analyze this image and convert all visually observable information into a highly detailed, structured JSON format.
+              ><code>Describe what you can see in the image and organize it as JSON. Cover these three parts.
 
-Your analysis must isolate:
-1. All inanimate objects (furniture, décor, architecture, props)
-2. All animate entities (humans, animals, fictional characters, stylized figures, mannequins)
-3. All environmental and compositional elements (lighting, shadows, reflections, depth, perspective)
+1. Inanimate objects, including furniture, decorations, architecture, and props.
+2. People, animals, fictional characters, stylized figures, and mannequins.
+3. The setting and composition, including light, shadows, reflections, depth, and perspective.
 
-When uncertain, do NOT guess.
-If any detail cannot be visually confirmed, explicitly mark it as:
-"unknown", "partially_visible", or "occluded".
-
-Never invent details.</code></pre>
+Use "unknown" when the image gives too little information, "partially_visible" when you can see only part of a feature, and "occluded" when something blocks it. Include only details you can see.</code></pre>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ===================== 07 REPOSITORY ===================== -->
+      <!-- Repository -->
       <section class="band" id="repo">
         <div class="shell">
           <div class="head rv">
@@ -3104,9 +3147,8 @@ Never invent details.</code></pre>
               <p class="kicker">Repository</p>
               <h2>Where everything <em>lives</em></h2>
               <p class="sub">
-                Eight folders at the top level. Nothing is zipped, nothing is
-                hidden behind an upload limit, and every change to the canon is
-                a commit you can read.
+                The 76 files are grouped into eight folders. Use this guide to
+                find a character sheet, follow a scene, or locate its prompt.
               </p>
             </div>
           </div>
@@ -3115,18 +3157,19 @@ Never invent details.</code></pre>
             <article class="node">
               <div class="path"><b>KnightGangRefs</b>/</div>
               <p>
-                Full turnarounds for the Knight Gang, from the founding four
-                through the Werewolf, the Robot, and the Interdimensional
-                Traveler.
+                Character sheets for the founding four and the rest of the
+                Knight Gang, including Miner, Trapmaster, Werewolf, and Time
+                Traveling Ninja.
               </p>
-              <div class="count">20 sheets</div>
+              <div class="count">22 sheets</div>
             </article>
 
             <article class="node">
               <div class="path"><b>TaoGang_ModelSheets</b>/</div>
               <p>
-                The monastery cast, including an unarmed Swordmaster and second
-                versions of the Lancer and Yin Yang Adept.
+                Reference sheets for the monastery cast include Swordmaster with
+                and without her weapon, plus two versions each of Lancer and Yin
+                Yang Adept.
               </p>
               <div class="count">11 sheets</div>
             </article>
@@ -3134,17 +3177,19 @@ Never invent details.</code></pre>
             <article class="node">
               <div class="path"><b>the_pantheon_of_three</b>/</div>
               <p>
-                Sheets, a four file prompt library, and two scene renders for
-                the trio, with the hall kept as a separate cleared plate.
+                Five sheets show Costume Prince, Warliege, and Trickster. Four
+                prompts accompany two views of the hall, one with the trio on
+                the red carpet and one with the hall empty.
               </p>
-              <div class="count">10 files</div>
+              <div class="count">11 files</div>
             </article>
 
             <article class="node">
               <div class="path"><b>tao_gang_meetup_comic_assets</b>/</div>
               <p>
-                Three finished plates and the continuity prompts that produced
-                them, split by the beat each one covers.
+                Three comic plates follow the conversation over tea through
+                Rogue’s arrival. Each has a prompt with dialogue and directions
+                for the panels.
               </p>
               <div class="count">6 files</div>
             </article>
@@ -3152,9 +3197,9 @@ Never invent details.</code></pre>
             <article class="node">
               <div class="path"><b>scene_introduce_rogue_to_tao_gang</b>/</div>
               <p>
-                The largest folder. Opening, transition, and closing frames,
-                prompts for three segments in several formats, the setting
-                extraction schema, four takes, and the dialogue.
+                Seven frames, six segment prompts, two files describing the
+                setting, four unused takes, and a transcript document the tea
+                room conversation.
               </p>
               <div class="count">20 files</div>
             </article>
@@ -3162,8 +3207,9 @@ Never invent details.</code></pre>
             <article class="node">
               <div class="path"><b>knight-gang-selfie-assets</b>/</div>
               <p>
-                The founding four group shot and the request that built it, down
-                to who holds the camera and where the device has to be.
+                The group selfie of Knight, Rogue, Wizard, and Assassin sits
+                beside the prompt that specifies their poses and the camera
+                position.
               </p>
               <div class="count">2 files</div>
             </article>
@@ -3171,8 +3217,8 @@ Never invent details.</code></pre>
             <article class="node">
               <div class="path"><b>no_discord_no_concord_assets</b>/</div>
               <p>
-                Setting plate and a seven to eight second video prompt for the
-                confrontation among the ruins, shot by shot with timings.
+                A reference image shows the ruins. The prompt gives the timing
+                and camera movement for a scene lasting seven to eight seconds.
               </p>
               <div class="count">2 files</div>
             </article>
@@ -3180,8 +3226,9 @@ Never invent details.</code></pre>
             <article class="node">
               <div class="path"><b>selfie_prompt_modules</b>/</div>
               <p>
-                The reusable selfie request in both XML and JSON, carrying the
-                sheet authority block that the rest of the library leans on.
+                The XML and JSON versions of the Tao Gang selfie prompt describe
+                how to arrange seven characters and match each one to a model
+                sheet.
               </p>
               <div class="count">2 files</div>
             </article>
@@ -3189,13 +3236,14 @@ Never invent details.</code></pre>
         </div>
       </section>
 
-      <!-- ===================== CLOSING ===================== -->
+      <!-- Closing -->
       <section class="closing">
         <div class="shell">
-          <h2 class="rv">Take it and <em>keep going</em></h2>
+          <h2 class="rv">Work with the <em>archive</em></h2>
           <p class="rv">
-            Fork it, extend a cast, add a scene pack. The only rule that travels
-            with the files is the one that made them work.
+            Clone the archive to work with the original files. If you add a
+            scene, keep its prompts with the artwork so someone else can
+            reproduce the shot.
           </p>
           <div class="rv">
             <div class="terminal">
@@ -3214,30 +3262,30 @@ Never invent details.</code></pre>
       <div class="shell">
         <div class="foot">
           <p class="legal">
-            Soul Knight is a trademark of ChillyRoom. This is an unofficial
-            archive built by fans and carries no affiliation with the studio.
+            Soul Knight is a trademark of ChillyRoom. Fans maintain this archive
+            independently of the studio.
           </p>
           <p>
-            Kept by
+            Maintained by
             <a
               href="https://github.com/Funny-Youngster"
               target="_blank"
               rel="noopener"
-              >@Funny-Youngster</a
+              >Funny Youngster</a
             >
             and
             <a
               href="https://github.com/LostInHustle"
               target="_blank"
               rel="noopener"
-              >@LostInHustle</a
+              >LostInHustle</a
             >
           </p>
         </div>
       </div>
     </footer>
 
-    <!-- ===================== LIGHTBOX ===================== -->
+    <!-- Lightbox -->
     <div
       class="lightbox"
       id="lightbox"
@@ -3263,7 +3311,7 @@ Never invent details.</code></pre>
       (function () {
         "use strict";
 
-        /* ---- scroll progress + pinned bar ---- */
+        /* Update the progress indicator and header as the page scrolls. */
         var rail = document.getElementById("railFill");
         var bar = document.getElementById("topbar");
         var tick = false;
@@ -3287,7 +3335,7 @@ Never invent details.</code></pre>
         );
         onScroll();
 
-        /* ---- reveal on scroll ---- */
+        /* Show each section when it enters the viewport. */
         var reveals = document.querySelectorAll(".rv");
         if ("IntersectionObserver" in window) {
           var io = new IntersectionObserver(
@@ -3310,7 +3358,7 @@ Never invent details.</code></pre>
           });
         }
 
-        /* ---- cast tabs ---- */
+        /* Show the collection selected in the cast tabs. */
         var tabs = Array.prototype.slice.call(
           document.querySelectorAll(".tab"),
         );
@@ -3332,7 +3380,7 @@ Never invent details.</code></pre>
           });
         });
 
-        /* ---- filmstrip: drop the edge fade once it is scrolled to the end ---- */
+        /* Hide the fade when the last frame comes into view. */
         document.querySelectorAll(".strip-wrap").forEach(function (wrap) {
           var strip = wrap.querySelector(".strip");
           if (!strip) return;
@@ -3346,7 +3394,7 @@ Never invent details.</code></pre>
           sync();
         });
 
-        /* ---- prompt reader ---- */
+        /* Switch the excerpt and its source link together. */
         var files = Array.prototype.slice.call(
           document.querySelectorAll(".file"),
         );
@@ -3355,7 +3403,7 @@ Never invent details.</code></pre>
         var sourceFor = {
           "doc-authority": "selfie_prompt_modules/tao_gang_selfie_spec.json",
           "doc-walk":
-            "the_pantheon_of_three/the_pantheon_of_three_prompt_library/the_pantheon_of_three_spotlight_walk_prompt_file.xml",
+            "the_pantheon_of_three/the_pantheon_of_three_prompt_library/the_pantheon_of_three_spotlight_walk_prompt_file.txt",
           "doc-continuity":
             "tao_gang_meetup_comic_assets/tao_gang_meetup_comic_prompts/rogueIntro_globalContinuity_rootScene.txt",
           "doc-parse":
@@ -3363,7 +3411,7 @@ Never invent details.</code></pre>
         };
         var tagFor = {
           "doc-authority": "json · excerpt",
-          "doc-walk": "xml · excerpt",
+          "doc-walk": "text · excerpt",
           "doc-continuity": "xml · excerpt",
           "doc-parse": "text · excerpt",
         };
@@ -3436,7 +3484,7 @@ Never invent details.</code></pre>
             );
           });
 
-        /* ---- lightbox ---- */
+        /* Open the selected image and step through the visible gallery. */
         var lb = document.getElementById("lightbox");
         var lbImg = document.getElementById("lbImg");
         var lbTitle = document.getElementById("lbTitle");
@@ -3512,7 +3560,7 @@ Never invent details.</code></pre>
           if (e.key === "ArrowRight") show(index + 1);
         });
 
-        /* ---- mark plates whose asset is missing instead of showing a broken icon ---- */
+        /* Flag any gallery image that fails to load. */
         document.querySelectorAll(".plate img").forEach(function (img) {
           img.addEventListener("error", function () {
             var host = img.closest(".plate");

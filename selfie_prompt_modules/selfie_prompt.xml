@@ -2,73 +2,73 @@
   <ModelSheetAuthority>
     <ModelSheets count="7">
       <Authority>
-        <Source>Model sheets are the sole and exclusive reference for all visual attributes.</Source>
+        <Source>Use the model sheets as the only reference for how each character looks.</Source>
         <Restrictions>
-          <Restriction>Use the exact facial structure and features shown in the model sheets. No deviations.</Restriction>
-          <Restriction>Use the exact eye shapes and colors only. No substitutions.</Restriction>
-          <Restriction>Use the exact hair colors, lengths, styles, bangs, and accessories only. No alterations.</Restriction>
-          <Restriction>Use the exact clothing, fabrics, patterns, and armor only. No redesigns.</Restriction>
-          <Restriction>Use the exact color palettes only. No palette shifts.</Restriction>
-          <Restriction>Use the exact body proportions and height relationships only. No reinterpretation.</Restriction>
-          <Restriction>Use the exact unique identifiers only. No additions.</Restriction>
-          <Restriction>No invented, modified, or omitted details under any circumstances.</Restriction>
+          <Restriction>Match each face to the shape and features on its sheet.</Restriction>
+          <Restriction>Keep each character’s eye shape and color.</Restriction>
+          <Restriction>Match the hair color, length, style, bangs, and accessories.</Restriction>
+          <Restriction>Copy the clothing, fabrics, patterns, and armor as drawn.</Restriction>
+          <Restriction>Use the same color palette as the sheet.</Restriction>
+          <Restriction>Keep the body proportions and relative heights shown.</Restriction>
+          <Restriction>Include only the distinguishing features on the sheet.</Restriction>
+          <Restriction>Reproduce every detail as drawn, without adding or leaving anything out.</Restriction>
         </Restrictions>
       </Authority>
     </ModelSheets>
     <RetrievalEmphasis>
-      <Rule>All visual attributes must be retrieved strictly and exclusively from the model sheets.</Rule>
-      <Rule>No attribute may appear unless it exists in the model sheets.</Rule>
-      <Rule>No hallucinated clothing, accessories, colors, features, or details.</Rule>
-      <Rule>Model sheet fidelity overrides all other instructions without exception.</Rule>
+      <Rule>Check each visual detail against its model sheet.</Rule>
+      <Rule>Include a feature only if the sheet shows it.</Rule>
+      <Rule>Use only the clothes, accessories, colors, and features pictured there.</Rule>
+      <Rule>If another instruction conflicts with a sheet, follow the sheet.</Rule>
     </RetrievalEmphasis>
   </ModelSheetAuthority>
 
   <ReferenceMaterials>
     <StyleReference>
       <Rendering>
-        <Linework>High fidelity semirealistic anime with tapered lines. Mandatory.</Linework>
-        <Shading>Hybrid cel shaded and painterly volumetric shading. Mandatory.</Shading>
+        <Linework>Draw in a detailed anime style with lifelike proportions and tapered lines.</Linework>
+        <Shading>Combine cel shading with painted shadows that give the figures volume.</Shading>
         <Materials>
-          <Metal>Highly specular reflections. Mandatory.</Metal>
-          <Fabric>Fine grain texture. Mandatory.</Fabric>
+          <Metal>Give the metal bright, sharp reflections.</Metal>
+          <Fabric>Show the fine grain of the fabric.</Fabric>
         </Materials>
-        <Surfaces>Soft, luminous rendering for organic surfaces. Mandatory.</Surfaces>
-        <Lighting>Warm directional lighting with cool ambient fill. Mandatory.</Lighting>
+        <Surfaces>Give skin and other organic surfaces a soft glow.</Surfaces>
+        <Lighting>Use warm directional light with cool ambient fill.</Lighting>
       </Rendering>
       <TitleCard>
         <Text>Welcome to The Tao Gang!</Text>
-        <Integration>The title must be integrated into the environment. No floating overlays.</Integration>
-        <Font>Font must resemble Soul Knight style. No alternate fonts.</Font>
+        <Integration>Place the title on a surface within the scene.</Integration>
+        <Font>Use lettering that matches the style of Soul Knight.</Font>
       </TitleCard>
     </StyleReference>
   </ReferenceMaterials>
 
   <PhotoSetting>
     <Location>
-      <Environment>Taoist utopia in the style of a hermitage with trees, mountains, and clouds. No substitutions.</Environment>
+      <Environment>Set the picture in an ideal Taoist retreat among trees, mountains, and clouds.</Environment>
     </Location>
     <Arrangement>
       <Distribution>
-        <Cluster>Characters must be tightly packed with minimal spacing. No wide gaps.</Cluster>
+        <Cluster>Group the characters close together.</Cluster>
       </Distribution>
       <Orientation>
-        <Facing>All characters must face the camera in a semicircle. No alternate orientations.</Facing>
+        <Facing>Arrange everyone in a semicircle facing the camera.</Facing>
       </Orientation>
       <Depth>
-        <FrontRow count="4">Small front row. Mandatory.</FrontRow>
-        <BackRow count="3">Small back row positioned less than one character width behind. Mandatory.</BackRow>
+        <FrontRow count="4">Place four characters close together in the front row.</FrontRow>
+        <BackRow count="3">Place three characters in the back row, less than the width of one person behind the front row.</BackRow>
       </Depth>
       <Visibility>
-        <Requirement>All characters must be fully visible. No occlusion.</Requirement>
+        <Requirement>Keep every character fully visible.</Requirement>
       </Visibility>
     </Arrangement>
   </PhotoSetting>
 
   <CharacterDetails>
     <ModelSheetFidelity>
-      <Appearance>Appearance must match the model sheets exactly. No deviations.</Appearance>
-      <Clothing>Clothing must match the model sheets exactly. No substitutions.</Clothing>
-      <Detail>All model sheet details must be present. No omissions.</Detail>
+      <Appearance>Match each character’s appearance to the sheet.</Appearance>
+      <Clothing>Dress each character exactly as shown.</Clothing>
+      <Detail>Include every detail of the design.</Detail>
     </ModelSheetFidelity>
 
     <Age>
@@ -76,31 +76,31 @@
     </Age>
 
     <WeaponConstraint>
-      <Remove>All weapons and handheld objects must be removed. None may appear.</Remove>
+      <Remove>Leave weapons and handheld props out of the picture.</Remove>
     </WeaponConstraint>
 
     <CameraPerspective>
-      <Viewpoint>Selfie taken at arm’s length. Mandatory.</Viewpoint>
-      <Holder>Exactly one character holds the camera. Mandatory.</Holder>
+      <Viewpoint>Frame the selfie from arm’s length.</Viewpoint>
+      <Holder>Have exactly one character hold the camera.</Holder>
     </CameraPerspective>
 
     <DeviceVisibility>
-      <Prohibition>No phone or device may be visible. The device must be fully out of frame.</Prohibition>
+      <Prohibition>Keep the phone or camera entirely outside the frame.</Prohibition>
     </DeviceVisibility>
 
     <Height>
       <Approximate>5'11"</Approximate>
-      <Adjustment>Apply foreshortening appropriate for a selfie. Mandatory.</Adjustment>
+      <Adjustment>Foreshorten the figures to match the camera’s position at arm’s length.</Adjustment>
     </Height>
 
     <AdditionalCharacterConstraints>
       <Swordmaster>
         <Hair>
-          <Coverage>Hair must cover one eye. No exceptions.</Coverage>
-          <Clip color="light green">Clip must be visible. No omission.</Clip>
+          <Coverage>Keep one eye covered by her bangs.</Coverage>
+          <Clip color="light green">Keep the clip visible in her bangs.</Clip>
           <Style>
-            <Length>Reaching the waist. No shortening.</Length>
-            <Structure>Ponytail. No alternate structures.</Structure>
+            <Length>Let her hair reach her waist.</Length>
+            <Structure>Tie her hair in a ponytail.</Structure>
           </Style>
         </Hair>
       </Swordmaster>

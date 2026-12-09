@@ -3,99 +3,99 @@
     "model_sheet_authority": {
       "priority_level": "critical",
       "source_count": 7,
-      "authority_source": "Model sheets are the sole and exclusive reference for all visual attributes.",
+      "authority_source": "Use the model sheets as the only reference for how each character looks.",
       "restrictions": [
-        "Use the exact facial structure and features shown in the model sheets. No deviations.",
-        "Use the exact eye shapes and colors only. No substitutions.",
-        "Use the exact hair colors, lengths, styles, bangs, and accessories only. No alterations.",
-        "Use the exact clothing, fabrics, patterns, and armor only. No redesigns.",
-        "Use the exact color palettes only. No palette shifts.",
-        "Use the exact body proportions and height relationships only. No reinterpretation.",
-        "Use the exact unique identifiers only. No additions.",
-        "No invented, modified, or omitted details under any circumstances."
+        "Match each face to the shape and features on its sheet.",
+        "Keep each character’s eye shape and color.",
+        "Match the hair color, length, style, bangs, and accessories.",
+        "Copy the clothing, fabrics, patterns, and armor as drawn.",
+        "Use the same color palette as the sheet.",
+        "Keep the body proportions and relative heights shown.",
+        "Include only the distinguishing features on the sheet.",
+        "Reproduce every detail as drawn, without adding or leaving anything out."
       ],
       "retrieval_emphasis": [
-        "All visual attributes must be retrieved strictly and exclusively from the model sheets.",
-        "No attribute may appear unless it exists in the model sheets.",
-        "No hallucinated clothing, accessories, colors, features, or details.",
-        "Model sheet fidelity overrides all other instructions without exception."
+        "Check each visual detail against its model sheet.",
+        "Include a feature only if the sheet shows it.",
+        "Use only the clothes, accessories, colors, and features pictured there.",
+        "If another instruction conflicts with a sheet, follow the sheet."
       ]
     },
     "reference_materials": {
       "style_reference": {
         "rendering": {
-          "linework": "High fidelity semirealistic anime with tapered lines. Mandatory.",
-          "shading": "Hybrid cel shaded and painterly volumetric shading. Mandatory.",
+          "linework": "Draw in a detailed anime style with lifelike proportions and tapered lines.",
+          "shading": "Combine cel shading with painted shadows that give the figures volume.",
           "materials": {
-            "metal": "Highly specular reflections. Mandatory.",
-            "fabric": "Fine grain texture. Mandatory.",
-            "surfaces": "Soft, luminous rendering for organic surfaces. Mandatory."
+            "metal": "Give the metal bright, sharp reflections.",
+            "fabric": "Show the fine grain of the fabric.",
+            "surfaces": "Give skin and other organic surfaces a soft glow."
           },
-          "lighting": "Warm directional lighting with cool ambient fill. Mandatory."
+          "lighting": "Use warm directional light with cool ambient fill."
         },
         "title_card": {
           "text": "Welcome to The Tao Gang!",
-          "integration": "The title must be integrated into the environment. No floating overlays.",
-          "font": "Font must resemble Soul Knight style. No alternate fonts."
+          "integration": "Place the title on a surface within the scene.",
+          "font": "Use lettering that matches the style of Soul Knight."
         }
       }
     },
     "photo_setting": {
       "location": {
-        "environment": "Taoist utopia in the style of a hermitage with trees, mountains, and clouds. No substitutions."
+        "environment": "Set the picture in an ideal Taoist retreat among trees, mountains, and clouds."
       },
       "arrangement": {
         "distribution": {
-          "cluster": "Characters must be tightly packed with minimal spacing. No wide gaps."
+          "cluster": "Group the characters close together."
         },
         "orientation": {
-          "facing": "All characters must face the camera in a semicircle. No alternate orientations."
+          "facing": "Arrange everyone in a semicircle facing the camera."
         },
         "depth": {
           "front_row": {
             "count": 4,
-            "description": "Small front row. Mandatory."
+            "description": "Place four characters close together in the front row."
           },
           "back_row": {
             "count": 3,
-            "description": "Small back row positioned less than one character width behind. Mandatory."
+            "description": "Place three characters in the back row, less than the width of one person behind the front row."
           }
         },
         "visibility": {
-          "requirement": "All characters must be fully visible. No occlusion."
+          "requirement": "Keep every character fully visible."
         }
       }
     },
     "character_details": {
       "model_sheet_fidelity": {
-        "appearance": "Appearance must match the model sheets exactly. No deviations.",
-        "clothing": "Clothing must match the model sheets exactly. No substitutions.",
-        "detail": "All model sheet details must be present. No omissions."
+        "appearance": "Match each character’s appearance to the sheet.",
+        "clothing": "Dress each character exactly as shown.",
+        "detail": "Include every detail of the design."
       },
       "demographics": {
         "age_approximate": 18,
         "height_approximate": "5'11\"",
-        "height_adjustment": "Apply foreshortening appropriate for a selfie. Mandatory."
+        "height_adjustment": "Foreshorten the figures to match the camera’s position at arm’s length."
       },
       "weapon_constraint": {
-        "remove": "All weapons and handheld objects must be removed. None may appear."
+        "remove": "Leave weapons and handheld props out of the picture."
       },
       "camera_perspective": {
-        "viewpoint": "Selfie taken at arm's length. Mandatory.",
-        "holder": "Exactly one character holds the camera. Mandatory.",
-        "device_visibility": "No phone or device may be visible. The device must be fully out of frame."
+        "viewpoint": "Frame the selfie from arm’s length.",
+        "holder": "Have exactly one character hold the camera.",
+        "device_visibility": "Keep the phone or camera entirely outside the frame."
       },
       "additional_character_constraints": {
         "swordmaster": {
           "hair": {
-            "coverage": "Hair must cover one eye. No exceptions.",
+            "coverage": "Keep one eye covered by her bangs.",
             "clip": {
               "color": "light green",
-              "visibility": "Clip must be visible. No omission."
+              "visibility": "Keep the clip visible in her bangs."
             },
             "style": {
-              "length": "Reaching the waist. No shortening.",
-              "structure": "Ponytail. No alternate structures."
+              "length": "Let her hair reach her waist.",
+              "structure": "Tie her hair in a ponytail."
             }
           }
         }

@@ -9,25 +9,25 @@
             <Character>Assassin</Character>
         </AllowedCharacters>
         <AppearanceConstraint>
-            All character appearances and clothing must remain exactly as shown in the source images with perfect detail accuracy.
+            Match each face, outfit, and detail to the source images.
         </AppearanceConstraint>
-        <AgeHint>All characters appear approximately 18 years old.</AgeHint>
+        <AgeHint>Everyone looks about 18 years old.</AgeHint>
     </SourceImages>
 
     <PhotoSetting>
         <Location>
-            A completely featureless, empty room with no visible environmental details.
+            An empty room with plain surfaces and no visible features.
         </Location>
 
         <Arrangement>
-            <Grouping>All four characters must be grouped very closely together.</Grouping>
+            <Grouping>Group all four characters close together.</Grouping>
             <Facing>All characters must face directly toward the camera.</Facing>
             <Leaning>All characters must lean slightly inward toward the center.</Leaning>
 
             <DepthConstraints>
-                <CameraDistance>All characters positioned near the camera.</CameraDistance>
+                <CameraDistance>Place everyone close to the camera.</CameraDistance>
                 <Separation>
-                    Minimal depth is required. No background separation between characters is allowed.
+                    Keep the group at nearly the same distance from the camera, with no background visible between them.
                 </Separation>
             </DepthConstraints>
 
@@ -46,12 +46,12 @@
     <HeightAndBodyConstraints>
 
         <HardRequirement>
-            These constraints are mandatory and must not be altered or contradicted.
+            Use the height and proportions below for every character.
         </HardRequirement>
 
         <UniversalHeight>Exactly 5'11"</UniversalHeight>
         <UniversalBodyType>
-            All characters must be equally tall and slender in overall proportion.
+            Give all four characters the same height and a slender build.
         </UniversalBodyType>
 
         <CharacterSpecifications>
@@ -71,8 +71,8 @@
             <Wizard>
                 Exactly 5'11" in height.
                 Slender and tall overall.
-                Exhibits a queenly, aloof, regal presence.
-                Must remain consistent in height with all other characters.
+                Give her the bearing of a queen and an aloof expression.
+                She stands as tall as the other three.
             </Wizard>
 
         </CharacterSpecifications>
@@ -88,9 +88,9 @@
     </Output>
 
     <Constraints>
-        <ExactCount>Exactly 4 distinct characters must be visible.</ExactCount>
-        <UniqueCharacters>No repeating characters.</UniqueCharacters>
-        <SingleHolder>Only one character provides the selfie perspective.</SingleHolder>
+        <ExactCount>Show all four characters.</ExactCount>
+        <UniqueCharacters>Show each person once.</UniqueCharacters>
+        <SingleHolder>One person in the group holds the camera.</SingleHolder>
     </Constraints>
 
     <CharacterOrder>

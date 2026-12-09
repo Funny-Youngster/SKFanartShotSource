@@ -2,7 +2,7 @@
   "title": "SWORDMASTER and LANCER Rogue Conversation",
   "duration": "10 seconds",
   "aspect_ratio": "4:3",
-  "style": "grounded cinematic realism, Nolan influenced",
+  "style": "cinematic realism in the style of Christopher Nolan",
 
   "global_requirements": {
     "analyze_images": true,
@@ -36,10 +36,10 @@
   "scene_constraints": {
     "environment": "monastery tea room",
     "time_of_day": "afternoon",
-    "mood": "serene contemplative calm",
+    "mood": "quiet and contemplative",
     "palette": "muted",
-    "props": ["tea cup", "low table", "traditional seating"],
-    "pacing": "moderate with internal eighteen second rhythm for gravitas",
+    "props": ["teacup", "low table", "traditional seating"],
+    "pacing": "The segment lasts ten seconds. Give the gestures the unhurried rhythm of a scene lasting eighteen seconds.",
     "lighting": {
       "key_light": "soft window light from camera left",
       "fill_light": "minimal",
@@ -56,20 +56,20 @@
   },
 
   "narrative_action": {
-    "description": "SWORDMASTER takes a slow sip of tea, lowers the cup, and sets it down. She reveals Rogue's impending arrival at the monastery with Taoist philosophical weight.",
+    "description": "SWORDMASTER takes a slow sip of tea, lowers the cup, and sets it down. She tells LANCER that Rogue is coming to the monastery and reflects on why Taoists value him.",
     "dialogue": "Rogue is coming to the monastery. We are going to meet him. Ignoring him is not an option. And as Taoists, we value champions who can do things that are metareal.",
-    "delivery": "calm resolute philosophical weight"
+    "delivery": "calm and resolute, with a pause for the final thought"
   },
 
   "camera_direction": {
     "shot_type": "closeup",
-    "lens": "85mm prime",
+    "lens": "85 mm prime",
     "framing": "centered",
     "markers": {
       "bangs_cover_right_eye": true,
       "hair_clip_visible": true
     },
-    "motion": "slow tilt downward following the cup then returning to face",
+    "motion": "Tilt down slowly with the cup, then return to her face.",
     "focus": {
       "primary": "face and hair clip",
       "secondary": "cup slightly soft"
@@ -86,8 +86,8 @@
   },
 
   "continuity_requirements": {
-    "starting_point": "immediately after LANCER statement of respect",
-    "ending_state": "stable exit leading into next sequence",
+    "starting_point": "immediately after LANCER says he respects Rogue",
+    "ending_state": "Hold the final frame for the cut to the next sequence.",
     "match_cut_alignment": "segments one and two",
     "visual_markers": {
       "hair_clip_visible": true,

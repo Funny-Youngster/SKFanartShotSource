@@ -1,75 +1,75 @@
 <PROMPT>
 
 <RENDERING_SPEC>
-  STYLE: High fidelity semirealistic anime.
-  LINEWORK: Exceptionally clean, softly tapered.
-  SHADING: Hybrid cel shaded + painterly volumetric.
+  STYLE: Detailed anime illustration with lifelike proportions.
+  LINEWORK: Clean lines with soft, tapered ends.
+  SHADING: Combine cel shading with painted shadows that give the figure volume.
   MATERIALS:
     METAL: Crisp specular reflections.
-    FABRIC: Subtle fine grain.
-    ORGANIC: Soft luminous texture.
+    FABRIC: Show the fine grain of the cloth.
+    ORGANIC: Paint organic surfaces with a soft glow.
   LIGHTING:
     KEY_LIGHT: Warm, directional, cinematic.
-    FILL_LIGHT: Cool ambient.
-    CONSISTENCY: Identical lighting direction, intensity, softness, and shadow behavior across ALL panels.
-  COLOR_PALETTE: Jewel tones + muted neutrals + autumn hues.
-  BACKGROUND: Clean, neutral, plain. Painterly texture with depth of field blur and reduced distant contrast.
-  AESTHETIC: Premium fantasy / JRPG key art quality.
+    FILL_LIGHT: Cool ambient fill light.
+    CONSISTENCY: Identical lighting direction, intensity, softness, and shadow behavior across all panels.
+  COLOR_PALETTE: Use jewel tones, muted neutrals, and autumn colors.
+  BACKGROUND: Use a plain, neutral background with a painted texture. Soften the focus and reduce contrast in the distance.
+  AESTHETIC: Give the illustration the finish of key art for a Japanese fantasy roleplaying game.
 </RENDERING_SPEC>
 
 <REDRAW_RULES>
   <STYLE_MATCH>
-    MATCH: High fidelity semirealistic anime.
+    MATCH: Detailed anime illustration with lifelike proportions.
     RENDERING_PROPERTIES: Must match the redrawn reference exactly.
   </STYLE_MATCH>
 
   <CHARACTER_VISIBILITY_ENFORCEMENT>
     REQUIREMENT:
-      • Character’s appearance MUST remain 100% visible.
-      • NO part of the body, silhouette, clothing, or identity may be obscured by the arms.
-      • Arms MUST NOT cover the torso, face, or any defining features.
+      • Character’s appearance must remain 100% visible.
+      • No part of the body, silhouette, clothing, or identity may be obscured by the arms.
+      • Arms must not cover the torso, face, or any defining features.
     SOURCE_REFERENCE: Visibility must match the uploaded source image.
   </CHARACTER_VISIBILITY_ENFORCEMENT>
 
   <CHARACTER_TRAITS>
-    EXPRESSION_POSTURE: Aloof, gorgeous vibe.
-    AGE: Appears mid twenties.
+    EXPRESSION_POSTURE: Give him a handsome, reserved appearance.
+    AGE: Appears to be around 25 years old.
     COLOR_MODE: Full color only.
 
-    HEIGHT: EXACTLY 5'11".
+    HEIGHT: Exactly 5'11".
     HEIGHT_ENFORCEMENT:
-      • Full body proportions MUST represent a tall 5'11" adult.
-      • NO shortening, compressing, shrinking, or stylizing the body.
-      • NO “average height” or “skinny short” silhouette.
+      • Use the proportions of a tall adult who stands five feet eleven inches.
+      • No shortening, compressing, shrinking, or stylizing the body.
+      • Keep the figure tall and broad enough to match the reference.
 
     BODY_PROPORTIONS:
       • Balanced, natural, anatomically correct.
-      • Leg to torso ratio MUST match a real 5'11" human.
-      • Shoulder width, limb length, and head to body ratio MUST reflect tall adult proportions.
+      • Balance the length of the legs and torso for an adult of this height.
+      • Keep the shoulders, limbs, and head in proportion to the height of a tall adult.
 
     WEAPON_REQUIREMENTS:
-      • Character MUST hold exactly ONE shield and ONE large knife/sword.
-      • BOTH weapons MUST be directly referenced from the uploaded source image.
-      • NO substitutions, redesigns, reinterpretations, or alternate versions.
-      • Weapon scale, shape, silhouette, materials, and detailing MUST match the source image precisely.
+      • The character must hold exactly one shield and one large blade, as shown in the reference.
+      • Both weapons must be directly referenced from the uploaded source image.
+      • No substitutions, redesigns, reinterpretations, or alternate versions.
+      • Weapon scale, shape, silhouette, materials, and detailing must match the source image precisely.
       • WEAPON CONSISTENCY ACROSS PANELS:
-          * In ALL full body views (front, left profile, right profile, back), the character MUST be visibly holding:
+          * Show both items in his hands in all four views, from the front, both sides, and the back.
               1. The same shield from the source image.
-              2. The same large knife/sword from the source image.
-          * Weapon position MUST remain consistent with natural anatomical variation for each view.
-          * Weapons MUST remain fully visible and unobscured in every full body panel.
-          * NO panel may omit, hide, crop out, or reposition the weapons in a way that contradicts the source image.
+              2. The same large blade from the source image.
+          * Keep the weapons in the same positions relative to his body as the view changes.
+          * Show both weapons clearly in every view of the whole figure.
+          * Show both weapons completely in each panel and match their positions to the source image.
   </CHARACTER_TRAITS>
 
   <IDENTITY_CONSISTENCY>
-    IDENTITY_LOCK: DO NOT alter facial features, hair, body shape, or clothing.
-    SOURCE_OF_IDENTITY: Uploaded reference image ONLY.
+    IDENTITY_LOCK: Do not alter facial features, hair, body shape, or clothing.
+    SOURCE_OF_IDENTITY: Uploaded reference image only.
   </IDENTITY_CONSISTENCY>
 </REDRAW_RULES>
 
 <STYLE>
-  BACKGROUND: Clean, neutral, plain.
-  AESTHETIC_MATCH: Rendering, realism, texture, and color treatment MUST match the redrawn character.
+  BACKGROUND: Plain and neutral.
+  AESTHETIC_MATCH: Rendering, realism, texture, and color treatment must match the redrawn character.
   SHEET_LOOK: Crisp, ready to print, highly detailed reference sheet.
 </STYLE>
 
@@ -82,16 +82,16 @@
       2. Left profile (facing left)
       3. Right profile (facing right)
       4. Back
-    POSE: Relaxed A pose, legs parallel.
+    POSE: Keep the legs parallel and angle the arms away from the torso in a relaxed stance.
 
     <ALIGNMENT>
       SCALE:
-        • All four full body views MUST share identical scale.
-        • Scale MUST represent EXACT 5'11" height.
-        • Head height and total body height MUST match across all four views.
+        • Draw the figure at the same scale in all four views.
+        • Draw the figure at a height of exactly five feet eleven inches.
+        • Head height and total body height must match across all four views.
       ANATOMY: Clean, accurate silhouette.
-      SPACING: Even spacing + clean panel separation.
-      FRAMING: Uniform framing across all full body panels.
+      SPACING: Space the panels evenly and separate them clearly.
+      FRAMING: Frame the whole figure the same way in each panel.
     </ALIGNMENT>
   </TOP_ROW>
 
@@ -103,26 +103,26 @@
 
     <ALIGNMENT>
       FACIAL_SCALE: Identical across all portraits.
-      SPACING: Even spacing + clean separation.
+      SPACING: Leave an even gap between portraits.
     </ALIGNMENT>
   </BOTTOM_ROW>
 </LAYOUT>
 
 <CONSISTENCY_RULES>
-  IDENTITY: Must remain perfectly consistent across ALL panels.
+  IDENTITY: Must remain perfectly consistent across all panels.
 
   SCALE:
     FULL_BODY:
-      • MUST represent EXACT 5'11".
-      • MUST remain constant across all full body views.
+      • Draw the character at exactly five feet eleven inches.
+      • Use the same scale in every view of the whole figure.
     PORTRAIT:
-      • Facial scale MUST remain constant across all portrait views.
+      • Facial scale must remain constant across all portrait views.
 
   ANATOMY:
-    • Accurate anatomy in ALL views.
-    • Proportions MUST reflect a tall, well balanced 5'11" adult.
-    • NO shortening of limbs, torso, or neck.
-    • NO stylized shrinking or “skinny short” silhouette.
+    • Accurate anatomy in all views.
+    • Use balanced adult proportions at a height of five feet eleven inches.
+    • No shortening of limbs, torso, or neck.
+    • Preserve the height and build shown in the reference.
 </CONSISTENCY_RULES>
 
 <LIGHTING_RULES>
@@ -148,7 +148,7 @@
 </PANELS>
 
 <FRAMING>
-  SPACING: Even spacing between ALL panels.
+  SPACING: Even spacing between all panels.
   SEPARATION: Clean panel dividers.
   UNIFORMITY: Uniform framing across both rows.
 </FRAMING>
@@ -158,8 +158,8 @@
 </OUTPUT>
 
 <REFERENCES>
-  IDENTITY_SOURCE: Uploaded reference image ONLY.
-  STYLE_SOURCE: Redrawn version ONLY.
+  IDENTITY_SOURCE: Uploaded reference image only.
+  STYLE_SOURCE: Redrawn version only.
 </REFERENCES>
 
 </PROMPT>

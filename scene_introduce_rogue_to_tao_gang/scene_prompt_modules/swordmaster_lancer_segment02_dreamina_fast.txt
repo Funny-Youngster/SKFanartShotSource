@@ -1,19 +1,23 @@
-The video is titled SWORDMASTER and LANCER Rogue Conversation. It runs for ten seconds in a four by three aspect ratio. The style is grounded cinematic realism with a tone influenced by Nolan. All provided images must be analyzed. The system must correctly identify SWORDMASTER_MODEL, LANCER_MODEL, and SCENE_CANON. Characters must match their model sheets exactly, and the environment must match the established scene canon. There can be no color drift, no outfit changes, and camera motion must remain minimal and controlled. The opening frame must match the canonical scene precisely.
+SWORDMASTER and LANCER Rogue Conversation
 
-Character Requirements
-The Swordmaster appears with her right eye covered by her bangs and a light green hair clip that remains visible throughout. She is slender, and her cup stays in the same hand in every shot. Her appearance must match the Swordmaster model sheet exactly.
+Film this segment in 4:3. It lasts ten seconds. Use cinematic realism in the style of Christopher Nolan. Identify SWORDMASTER_MODEL, LANCER_MODEL, and SCENE_CANON from the supplied images. Match the cast to their sheets and the opening frame to SCENE_CANON. Keep camera movements small, and keep the outfits and colors consistent.
 
-The Lancer maintains a calm, attentive, grounded demeanor. His appearance must match the Lancer model sheet exactly.
+Characters
 
-Scene Requirements
-The environment, lighting, palette, and props must remain consistent with the established monastery tea room scene. Afternoon light filters in with a contemplative calm. Props remain unchanged: the tea cup, the low table, and traditional seating. The pacing is moderate, allowing a pause after the question and a smile to mark the emotional beat. The segment runs for ten seconds, with pacing that gives the tonal shift room to breathe.
+Swordmaster is slender. Her bangs cover her right eye, her pale green clip stays visible, and she keeps the cup in the same hand. Lancer sits calmly and listens. Both should look exactly as they do on their sheets.
 
-Shot Progression
-The sequence begins with a closeup of the Lancer, framed from a three quarter angle with an 85mm lens. His gaze turns toward the Swordmaster, eyes curious and engaged. The camera remains static with a subtle handheld tremor, and focus stays locked on his expression. His eye line matches the Swordmaster’s previous shot, and the composition is centered with depth visible in the background.
+Setting
 
-The Swordmaster exhales softly in response, amused and lightly mocking. Her bangs continue to obscure her right eye, and the hair clip remains visible. The closeup continues the visual continuity from her earlier list of titles. The camera breathes with a slight shift, and focus rests on her visible eye and mouth.
+Afternoon light falls across the monastery tea room. Keep the same teacup, low table, seats, colors, and lighting as in the previous segment. Leave room for a pause after the question and for Lancer’s smile.
 
-The Lancer then speaks in a medium shot from a three quarter angle with a 50mm lens. The framing is steady and centered. His delivery shifts from skepticism to respect as he faces the camera and says: “At first I thought it was just nonsense, but then I realized you meant that red haired guy. I know him, and I respect him because he saved the Airbender from falling into the Abyss of Turbid Chi.” His tone is respectful and grounded. This prepares the cut back to the Swordmaster’s closeup with her tea, hair clip still visible, maintaining continuity.
+Shots
 
-Continuity Requirements
-The segment begins immediately after the Swordmaster’s mocking list of titles and transitions smoothly into the closeup of her with tea. All visual markers remain consistent: bangs covering the right eye, hair clip visible, props unchanged, lighting unchanged, and camera angle preserved. Dialogue is delivered in English with automatic translation disabled to maintain authenticity.
+Start just after Swordmaster’s mocking list of titles. Frame Lancer’s face at a ¾ angle with an 85 mm lens. He turns toward her with curiosity. Center him, keep his expression in focus, and leave the depth of the room visible behind him. Match his gaze to Swordmaster’s position in the previous shot. The camera holds still apart from a slight handheld tremor.
+
+Cut to Swordmaster. She lets out a soft, amused breath. Match the framing of her earlier list of titles, allowing a small camera shift. Focus on her visible eye and mouth. Her bangs still cover her right eye and the clip stays in view.
+
+Widen to a steady medium shot of Lancer at a ¾ angle with a 50 mm lens. He faces the camera. The skepticism gives way to respect as he speaks.
+
+“At first I thought it was just nonsense, but then I realized you meant the guy with red hair. I know him, and I respect him because he saved the Airbender from falling into the Abyss of Turbid Chi.”
+
+Cut back to Swordmaster with her tea. Match the camera angle, props, light, and her hair clip across the cut. Keep the dialogue in English and disable automatic translation.
