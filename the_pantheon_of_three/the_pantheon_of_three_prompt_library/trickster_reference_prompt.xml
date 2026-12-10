@@ -47,11 +47,11 @@
         • Show subtle muscle definition.
         • Match the proportions of her waist and hips to the reference.
         • Long, elegant limbs consistent with a tall 5'11" frame.
-        • Keep the adult proportions in the reference. Avoid exaggerating the curves or muscles or giving her a child’s build.
+        • Keep the adult proportions in the reference. Avoid exaggerating the curves or muscles or giving her a child's build.
       </BODY_TYPE>
 
       <CLOAK_AND_HOOD>
-        • Match the cloak’s dark exterior, ornate gold patterns, and red lining to the reference.
+        • Match the cloak's dark exterior, ornate gold patterns, and red lining to the reference.
         • Keep the hood up in every view.
         • Hood must cover the upper head and frame the face exactly like the reference.
         • Keep her eyes, both colors of her hair, and the marking on her face visible beneath the hood.
@@ -174,16 +174,16 @@
 
 <PANELS>
   <FULL_BODY_PANELS>
-    <PANEL order="1" type="full-body" view="front"/>
-    <PANEL order="2" type="full-body" view="left-profile" facing="left"/>
-    <PANEL order="3" type="full-body" view="right-profile" facing="right"/>
-    <PANEL order="4" type="full-body" view="back"/>
+    <PANEL order="1" type="full figure" view="front"/>
+    <PANEL order="2" type="full figure" view="left profile" facing="left"/>
+    <PANEL order="3" type="full figure" view="right profile" facing="right"/>
+    <PANEL order="4" type="full figure" view="back"/>
   </FULL_BODY_PANELS>
 
   <PORTRAIT_PANELS>
     <PANEL order="1" type="portrait" view="front"/>
-    <PANEL order="2" type="portrait" view="left-profile" facing="left"/>
-    <PANEL order="3" type="portrait" view="right-profile" facing="right"/>
+    <PANEL order="2" type="portrait" view="left profile" facing="left"/>
+    <PANEL order="3" type="portrait" view="right profile" facing="right"/>
   </PORTRAIT_PANELS>
 </PANELS>
 

@@ -106,10 +106,10 @@
     <panel id="3">
       <camera><shotType>closeup</shotType><angle>¾ view</angle><composition>focus on SWORDMASTER</composition></camera>
       <action>
-        <description>Frame SWORDMASTER’s face. She holds the cup near her lips and lets out a quiet, amused breath. Her bangs cover her right eye.</description>
+        <description>Frame SWORDMASTER's face. She holds the cup near her lips and lets out a quiet, amused breath. Her bangs cover her right eye.</description>
       </action>
       <dialogue>
-        <line>He’s been giving himself a whole list of titles:</line>
+        <line>He's been giving himself a whole list of titles:</line>
       </dialogue>
     </panel>
 

@@ -5,7 +5,7 @@
         <Source>Use the model sheets as the only reference for how each character looks.</Source>
         <Restrictions>
           <Restriction>Match each face to the shape and features on its sheet.</Restriction>
-          <Restriction>Keep each character’s eye shape and color.</Restriction>
+          <Restriction>Keep each character's eye shape and color.</Restriction>
           <Restriction>Match the hair color, length, style, bangs, and accessories.</Restriction>
           <Restriction>Copy the clothing, fabrics, patterns, and armor as drawn.</Restriction>
           <Restriction>Use the same color palette as the sheet.</Restriction>
@@ -66,7 +66,7 @@
 
   <CharacterDetails>
     <ModelSheetFidelity>
-      <Appearance>Match each character’s appearance to the sheet.</Appearance>
+      <Appearance>Match each character's appearance to the sheet.</Appearance>
       <Clothing>Dress each character exactly as shown.</Clothing>
       <Detail>Include every detail of the design.</Detail>
     </ModelSheetFidelity>
@@ -80,7 +80,7 @@
     </WeaponConstraint>
 
     <CameraPerspective>
-      <Viewpoint>Frame the selfie from arm’s length.</Viewpoint>
+      <Viewpoint>Frame the selfie from arm's length.</Viewpoint>
       <Holder>Have exactly one character hold the camera.</Holder>
     </CameraPerspective>
 
@@ -90,7 +90,7 @@
 
     <Height>
       <Approximate>5'11"</Approximate>
-      <Adjustment>Foreshorten the figures to match the camera’s position at arm’s length.</Adjustment>
+      <Adjustment>Foreshorten the figures to match the camera's position at arm's length.</Adjustment>
     </Height>
 
     <AdditionalCharacterConstraints>

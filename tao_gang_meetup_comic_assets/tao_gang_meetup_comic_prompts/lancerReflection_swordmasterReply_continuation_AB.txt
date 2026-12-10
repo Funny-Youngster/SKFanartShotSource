@@ -30,7 +30,7 @@
 
       <action>
         <description>
-          Frame LANCER’s face as he looks at the camera with a quiet smile. Match his features and proportions to his sheet.
+          Frame LANCER's face as he looks at the camera with a quiet smile. Match his features and proportions to his sheet.
         </description>
       </action>
 
@@ -49,14 +49,14 @@
 
       <action>
         <description>
-          Frame SWORDMASTER’s face as she takes a slow sip of tea and calmly sets the cup down. Her bangs cover her right eye, and the pale green clip stays visible.
+          Frame SWORDMASTER's face as she takes a slow sip of tea and calmly sets the cup down. Her bangs cover her right eye, and the pale green clip stays visible.
         </description>
       </action>
 
       <dialogue>
         <line speaker="SWORDMASTER">Rogue is coming to the monastery.</line>
-        <line speaker="SWORDMASTER">We’re going to meet him.</line>
-        <line speaker="SWORDMASTER">Ignoring him isn’t an option.</line>
+        <line speaker="SWORDMASTER">We're going to meet him.</line>
+        <line speaker="SWORDMASTER">Ignoring him isn't an option.</line>
         <line speaker="SWORDMASTER">And as Taoists… we value champions who can do things that are metareal.</line>
       </dialogue>
     </panel>

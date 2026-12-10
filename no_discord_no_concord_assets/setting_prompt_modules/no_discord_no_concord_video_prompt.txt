@@ -1,21 +1,21 @@
 <videoPrompt>
   <meta>
-    <duration seconds="7-8" />
+    <duration seconds="7 to 8" />
     <format ratio="4:3" orientation="horizontal" />
     <style quality="production" influence="Soul Knight" />
-    <startingFrame source="attached-confrontation-image" />
+    <startingFrame source="the attached image of the confrontation" />
   </meta>
 
   <characters>
     <rogue
-      reference="model-sheet-rogue"
+      reference="Rogue model sheet"
       hair="red"
       emotion="calm and determined"
       weapons="a silver sword and a red sword"
       integrity="strict"
     />
     <airbender
-      reference="model-sheet-airbender"
+      reference="Airbender model sheet"
       version="yin"
       qiState="turbid"
       aura="dark and sinister"
@@ -36,7 +36,7 @@
   </environment>
 
   <themes>
-    <motif keyword="no-discord-no-concord" />
+    <motif keyword="No Discord, No Concord" />
     <contrast type="opposing moral choices" />
     <symbolism type="their fates come together" />
   </themes>
@@ -73,7 +73,7 @@
 
     <shot id="3" start="3.0" end="5.0">
       <camera
-        angle="over Airbender’s shoulder"
+        angle="over Airbender's shoulder"
         lens="slight compression"
         movement="glide forward"
       />
@@ -99,9 +99,9 @@
         />
         <rogue
           attack="swings his right fist"
-          target="Airbender’s abdomen"
+          target="Airbender's abdomen"
         />
-        <effects qi="scatters upward" origin="Airbender’s back" />
+        <effects qi="scatters upward" origin="Airbender's back" />
       </action>
     </shot>
 
