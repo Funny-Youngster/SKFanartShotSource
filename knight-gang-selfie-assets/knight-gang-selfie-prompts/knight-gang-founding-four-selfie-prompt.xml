@@ -39,7 +39,7 @@
 
     <CameraPerspective>
         <Type>Selfie perspective</Type>
-        <Holder>Exactly one character holds the camera at arm’s length.</Holder>
+        <Holder>Exactly one character holds the camera at arm's length.</Holder>
         <DeviceVisibility>The camera or device must not appear anywhere in the frame.</DeviceVisibility>
     </CameraPerspective>
 

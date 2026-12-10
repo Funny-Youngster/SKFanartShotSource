@@ -6,7 +6,7 @@
       "authority_source": "Use the model sheets as the only reference for how each character looks.",
       "restrictions": [
         "Match each face to the shape and features on its sheet.",
-        "Keep each character’s eye shape and color.",
+        "Keep each character's eye shape and color.",
         "Match the hair color, length, style, bangs, and accessories.",
         "Copy the clothing, fabrics, patterns, and armor as drawn.",
         "Use the same color palette as the sheet.",
@@ -68,20 +68,20 @@
     },
     "character_details": {
       "model_sheet_fidelity": {
-        "appearance": "Match each character’s appearance to the sheet.",
+        "appearance": "Match each character's appearance to the sheet.",
         "clothing": "Dress each character exactly as shown.",
         "detail": "Include every detail of the design."
       },
       "demographics": {
         "age_approximate": 18,
         "height_approximate": "5'11\"",
-        "height_adjustment": "Foreshorten the figures to match the camera’s position at arm’s length."
+        "height_adjustment": "Foreshorten the figures to match the camera's position at arm's length."
       },
       "weapon_constraint": {
         "remove": "Leave weapons and handheld props out of the picture."
       },
       "camera_perspective": {
-        "viewpoint": "Frame the selfie from arm’s length.",
+        "viewpoint": "Frame the selfie from arm's length.",
         "holder": "Have exactly one character hold the camera.",
         "device_visibility": "Keep the phone or camera entirely outside the frame."
       },

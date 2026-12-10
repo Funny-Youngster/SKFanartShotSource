@@ -25,7 +25,7 @@
 
   <CHARACTER_VISIBILITY_ENFORCEMENT>
     REQUIREMENT:
-      • Character’s appearance must remain 100% visible.
+      • Character's appearance must remain 100% visible.
       • No part of the body, silhouette, clothing, or identity may be obscured by the arms.
       • Arms must not cover the torso, face, or any defining features.
     SOURCE_REFERENCE: Visibility must match the uploaded source image.
@@ -134,16 +134,16 @@
 
 <PANELS>
   <FULL_BODY_PANELS>
-    <PANEL order="1" type="full-body" view="front"/>
-    <PANEL order="2" type="full-body" view="left-profile" facing="left"/>
-    <PANEL order="3" type="full-body" view="right-profile" facing="right"/>
-    <PANEL order="4" type="full-body" view="back"/>
+    <PANEL order="1" type="full figure" view="front"/>
+    <PANEL order="2" type="full figure" view="left profile" facing="left"/>
+    <PANEL order="3" type="full figure" view="right profile" facing="right"/>
+    <PANEL order="4" type="full figure" view="back"/>
   </FULL_BODY_PANELS>
 
   <PORTRAIT_PANELS>
     <PANEL order="1" type="portrait" view="front"/>
-    <PANEL order="2" type="portrait" view="left-profile" facing="left"/>
-    <PANEL order="3" type="portrait" view="right-profile" facing="right"/>
+    <PANEL order="2" type="portrait" view="left profile" facing="left"/>
+    <PANEL order="3" type="portrait" view="right profile" facing="right"/>
   </PORTRAIT_PANELS>
 </PANELS>
 

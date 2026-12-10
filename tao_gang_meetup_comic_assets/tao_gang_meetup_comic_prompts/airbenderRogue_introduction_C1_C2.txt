@@ -21,7 +21,7 @@
     <visualLocks>
       <globalCharacterProportions priority="highest">
         <rule>Each character is exactly five feet eleven inches tall.</rule>
-        <rule>Match each character’s proportions and outline to the model sheet.</rule>
+        <rule>Match each character's proportions and outline to the model sheet.</rule>
         <rule>Show everyone at the same height when they stand on level ground.</rule>
       </globalCharacterProportions>
 
@@ -70,7 +70,7 @@
       </action>
 
       <dialogue>
-        <line speaker="AIRBENDER">It’s been ages since I was trapped in that ancient mirage, wrestling with the qi.</line>
+        <line speaker="AIRBENDER">It's been ages since I was trapped in that ancient mirage, wrestling with the qi.</line>
         <line speaker="AIRBENDER">And this (lightly tapping Rogue) is the young warrior who pulled me out of that Saṃsāra loop.</line>
         <line speaker="AIRBENDER">Rogue, meet my friends: Swordmaster and Lancer.</line>
         <line speaker="AIRBENDER">And yes, he really is Rogue, a true believer in Interdimensionalism, the broader framework that encompasses Taoism.</line>

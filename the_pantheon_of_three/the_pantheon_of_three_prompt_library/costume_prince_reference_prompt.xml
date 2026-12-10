@@ -33,7 +33,7 @@
     </REMOVE_FROM_SOURCE_IMAGE>
 
     <IDENTITY_LOCK_AFTER_REMOVAL>
-      <RULE>Once the bottles and clutter are gone, use the cleaned image as the only reference for the character’s design.</RULE>
+      <RULE>Once the bottles and clutter are gone, use the cleaned image as the only reference for the character's design.</RULE>
       <RULE>Do not reintroduce bottles or extra people in any panel.</RULE>
     </IDENTITY_LOCK_AFTER_REMOVAL>
   </REFERENCE_CLEANUP>
@@ -64,7 +64,7 @@
         <COLOR>Bright vibrant green.</COLOR>
         <HOOD_FEATURES>Add two large, raised frog eyes to the forehead of the hood. They are golden yellow with black pupils.</HOOD_FEATURES>
         <BELLY_PATCH>
-          <DESCRIPTION>A pale yellowish green belly patch with a line drawing of a frog’s mouth.</DESCRIPTION>
+          <DESCRIPTION>A pale yellowish green belly patch with a line drawing of a frog's mouth.</DESCRIPTION>
           <RULE>Leave the patch empty in every view.</RULE>
         </BELLY_PATCH>
         <FIT>Kigurumi must be oversized, baggy, and slouchy.</FIT>
@@ -227,16 +227,16 @@
 
   <PANELS>
     <FULL_BODY_PANELS>
-      <PANEL order="1" type="full-body" view="front"/>
-      <PANEL order="2" type="full-body" view="left-profile" facing="left"/>
-      <PANEL order="3" type="full-body" view="right-profile" facing="right"/>
-      <PANEL order="4" type="full-body" view="back"/>
+      <PANEL order="1" type="full figure" view="front"/>
+      <PANEL order="2" type="full figure" view="left profile" facing="left"/>
+      <PANEL order="3" type="full figure" view="right profile" facing="right"/>
+      <PANEL order="4" type="full figure" view="back"/>
     </FULL_BODY_PANELS>
 
     <PORTRAIT_PANELS>
       <PANEL order="1" type="portrait" view="front"/>
-      <PANEL order="2" type="portrait" view="left-profile" facing="left"/>
-      <PANEL order="3" type="portrait" view="right-profile" facing="right"/>
+      <PANEL order="2" type="portrait" view="left profile" facing="left"/>
+      <PANEL order="3" type="portrait" view="right profile" facing="right"/>
     </PORTRAIT_PANELS>
   </PANELS>
 
