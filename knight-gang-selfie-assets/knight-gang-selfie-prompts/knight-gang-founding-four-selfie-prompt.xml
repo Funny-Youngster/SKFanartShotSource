@@ -1,37 +1,31 @@
 <SELFIE_REQUEST>
 
   <CHARACTERS>
-    Feature exactly four distinct characters from the uploaded reference
-    images, arranged from left to right: Knight, Rogue, Wizard, Assassin.
+    Use the uploaded character references. Place Knight, Rogue, Wizard,
+    and Assassin in that order from left to right.
 
     Faithfully preserve their original appearances, facial features,
     hairstyles, clothing, accessories, colors, and distinguishing details.
     Do not redesign, simplify, or mirror their original designs.
 
-    All four characters appear approximately 18 years old and are exactly
-    5'11" tall, with slender, tall, and naturally balanced body proportions.
+    All four look about 18 years old and stand exactly 5 feet 11 inches
+    tall. Give them slender builds with natural proportions.
 
-    Wizard retains her graceful, curvy physique and gorgeous, aloof,
-    queen-like presence while maintaining the same height and overall
-    slender silhouette as the others.
+    Give Wizard graceful curves, striking features, and the aloof bearing
+    of a queen. She shares the others' height and slender build.
   </CHARACTERS>
 
   <SCENE>
-    A completely empty, featureless room with a clean, neutral background.
+    Set the scene in an empty room with a plain, neutral background.
 
-    All four characters are grouped closely together, facing the camera
-    directly and leaning slightly inward. Keep them at approximately
-    the same distance from the camera, with natural poses and authentic
-    group chemistry.
-
-    Everyone must be clearly visible without obstructing one another.
+    Bring the four close together, facing the camera and leaning slightly
+    inward. Keep them about the same distance from the camera. Give them
+    relaxed poses and keep each person clearly in view.
   </SCENE>
 
   <CAMERA>
-    Authentic group selfie taken at arm's length by exactly one
-    of the four characters.
-
-    The camera device must remain outside the frame.
+    One member of the group takes the selfie at arm's length. Keep the
+    camera outside the frame.
 
     Use a natural selfie perspective with minimal lens distortion,
     balanced framing, and realistic facial proportions.
@@ -41,27 +35,22 @@
     Faithfully match the original reference images' art style,
     linework, shading, textures, colors, and rendering quality.
 
-    Maintain consistent lighting and artistic treatment across
-    all four characters.
-
-    The result must feel like one cohesive, newly illustrated scene,
-    not four reference characters pasted into a shared composition.
+    Draw all four together as one scene. Use the same light and the
+    same level of detail on every face and outfit.
   </VISUAL_STYLE>
 
   <CONSTRAINTS>
-    - Exactly four unique characters, without duplicates.
-    - All four characters are exactly 5'11" tall.
-    - Preserve each character's original identity and physique.
-    - Only one character takes the selfie.
-    - No visible camera device.
-    - No additional characters or background distractions.
-    - Natural anatomy and five fingers on each visible hand.
+    Show only these four characters, each appearing once. Keep their
+    original features and builds, and make each one exactly 5 feet
+    11 inches tall. One person holds the camera outside the frame.
+    Keep the background free of distractions. Use natural anatomy
+    and draw five fingers on each visible hand.
   </CONSTRAINTS>
 
   <OUTPUT>
     ASPECT_RATIO: 4:3
     ORIENTATION: Landscape
-    QUALITY: Premium, highly detailed, full-color illustration.
+    QUALITY: A polished illustration in full color with fine detail.
     MOOD: Natural, spontaneous, intimate, and visually cohesive.
   </OUTPUT>
 
