@@ -1,100 +1,68 @@
-<SelfieRequest>
+<SELFIE_REQUEST>
 
-    <SourceImages>
-        <TotalCharacters>4</TotalCharacters>
-        <AllowedCharacters>
-            <Character>Knight</Character>
-            <Character>Rogue</Character>
-            <Character>Wizard</Character>
-            <Character>Assassin</Character>
-        </AllowedCharacters>
-        <AppearanceConstraint>
-            Match each face, outfit, and detail to the source images.
-        </AppearanceConstraint>
-        <AgeHint>Everyone looks about 18 years old.</AgeHint>
-    </SourceImages>
+  <CHARACTERS>
+    Feature exactly four distinct characters from the uploaded reference
+    images, arranged from left to right: Knight, Rogue, Wizard, Assassin.
 
-    <PhotoSetting>
-        <Location>
-            An empty room with plain surfaces and no visible features.
-        </Location>
+    Faithfully preserve their original appearances, facial features,
+    hairstyles, clothing, accessories, colors, and distinguishing details.
+    Do not redesign, simplify, or mirror their original designs.
 
-        <Arrangement>
-            <Grouping>Group all four characters close together.</Grouping>
-            <Facing>All characters must face directly toward the camera.</Facing>
-            <Leaning>All characters must lean slightly inward toward the center.</Leaning>
+    All four characters appear approximately 18 years old and are exactly
+    5'11" tall, with slender, tall, and naturally balanced body proportions.
 
-            <DepthConstraints>
-                <CameraDistance>Place everyone close to the camera.</CameraDistance>
-                <Separation>
-                    Keep the group at nearly the same distance from the camera, with no background visible between them.
-                </Separation>
-            </DepthConstraints>
+    Wizard retains her graceful, curvy physique and gorgeous, aloof,
+    queen-like presence while maintaining the same height and overall
+    slender silhouette as the others.
+  </CHARACTERS>
 
-            <Visibility>
-                All characters must be fully visible and unobstructed.
-            </Visibility>
-        </Arrangement>
-    </PhotoSetting>
+  <SCENE>
+    A completely empty, featureless room with a clean, neutral background.
 
-    <CameraPerspective>
-        <Type>Selfie perspective</Type>
-        <Holder>Exactly one character holds the camera at arm's length.</Holder>
-        <DeviceVisibility>The camera or device must not appear anywhere in the frame.</DeviceVisibility>
-    </CameraPerspective>
+    All four characters are grouped closely together, facing the camera
+    directly and leaning slightly inward. Keep them at approximately
+    the same distance from the camera, with natural poses and authentic
+    group chemistry.
 
-    <HeightAndBodyConstraints>
+    Everyone must be clearly visible without obstructing one another.
+  </SCENE>
 
-        <HardRequirement>
-            Use the height and proportions below for every character.
-        </HardRequirement>
+  <CAMERA>
+    Authentic group selfie taken at arm's length by exactly one
+    of the four characters.
 
-        <UniversalHeight>Exactly 5'11"</UniversalHeight>
-        <UniversalBodyType>
-            Give all four characters the same height and a slender build.
-        </UniversalBodyType>
+    The camera device must remain outside the frame.
 
-        <CharacterSpecifications>
+    Use a natural selfie perspective with minimal lens distortion,
+    balanced framing, and realistic facial proportions.
+  </CAMERA>
 
-            <Knight>
-                Exactly 5'11", tall and slender.
-            </Knight>
+  <VISUAL_STYLE>
+    Faithfully match the original reference images' art style,
+    linework, shading, textures, colors, and rendering quality.
 
-            <Rogue>
-                Exactly 5'11", tall and slender.
-            </Rogue>
+    Maintain consistent lighting and artistic treatment across
+    all four characters.
 
-            <Assassin>
-                Exactly 5'11", tall and slender.
-            </Assassin>
+    The result must feel like one cohesive, newly illustrated scene,
+    not four reference characters pasted into a shared composition.
+  </VISUAL_STYLE>
 
-            <Wizard>
-                Exactly 5'11" in height.
-                Slender and tall overall.
-                Give her the bearing of a queen and an aloof expression.
-                She stands as tall as the other three.
-            </Wizard>
+  <CONSTRAINTS>
+    - Exactly four unique characters, without duplicates.
+    - All four characters are exactly 5'11" tall.
+    - Preserve each character's original identity and physique.
+    - Only one character takes the selfie.
+    - No visible camera device.
+    - No additional characters or background distractions.
+    - Natural anatomy and five fingers on each visible hand.
+  </CONSTRAINTS>
 
-        </CharacterSpecifications>
+  <OUTPUT>
+    ASPECT_RATIO: 4:3
+    ORIENTATION: Landscape
+    QUALITY: Premium, highly detailed, full-color illustration.
+    MOOD: Natural, spontaneous, intimate, and visually cohesive.
+  </OUTPUT>
 
-    </HeightAndBodyConstraints>
-
-    <Output>
-        <AspectRatio>
-            <Width>4</Width>
-            <Height>3</Height>
-        </AspectRatio>
-        <Orientation>Landscape</Orientation>
-    </Output>
-
-    <Constraints>
-        <ExactCount>Show all four characters.</ExactCount>
-        <UniqueCharacters>Show each person once.</UniqueCharacters>
-        <SingleHolder>One person in the group holds the camera.</SingleHolder>
-    </Constraints>
-
-    <CharacterOrder>
-        Knight, Rogue, Wizard, Assassin
-    </CharacterOrder>
-
-</SelfieRequest>
+</SELFIE_REQUEST>
