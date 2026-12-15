@@ -36,7 +36,9 @@ The demo opens 62 files directly. You can browse all 55 images, play both videos
 
 - **Knight Gang.** The 26 sheets include the founding four, Trapmaster, and Special Forces. The Beheaded holds a frying pan in one hand and a ball of blue light in the other. [Knight Gang sheets](KnightGangRefs/) · [Rogue](KnightGangRefs/rogue_model_sheet.png) · [Trapmaster](KnightGangRefs/trapmaster_model_sheet.jpg) · [Special Forces](KnightGangRefs/special_forces_model_sheet.jpeg) · [The Beheaded](KnightGangRefs/the_beheaded_model_sheet.jpeg)
 
-  Physicist wears glasses and a white lab coat. Arcane Knight wears a winged helmet and carries a staff topped with a gold cobra. [Physicist](KnightGangRefs/physicist_model_sheet.jpg) · [Arcane Knight](KnightGangRefs/arcane_knight_model_sheet.jpeg)
+  Wizard wears a pointed brown hat and an ochre cape. Necromancer has curved horns and carries a staff topped with a skull. Both sheets show four standing views and three portraits. [Wizard](KnightGangRefs/wizard_model_sheet.jpg) · [Necromancer](KnightGangRefs/necromancer_model_sheet.jpg)
+
+  Physicist wears glasses and a white lab coat. Arcane Knight wears dark armor and a purple cape, with gold wings on the helmet and a gold cobra on the staff. [Physicist](KnightGangRefs/physicist_model_sheet.jpg) · [Arcane Knight](KnightGangRefs/arcane_knight_model_sheet.jpg)
 
   Miner carries her pickaxe across one shoulder. Element Envoy's sheet shows the gold mask and pale hood from four angles. [Miner](KnightGangRefs/miner_model_sheet.jpeg) · [Element Envoy](KnightGangRefs/element_envoy_model_sheet.jpeg)
 
@@ -54,7 +56,7 @@ The demo opens 62 files directly. You can browse all 55 images, play both videos
 
 ### Group pictures
 
-- **The founding four.** The two files are a group portrait of Knight, Rogue, Wizard, and Assassin and the XML prompt for their selfie. [Founding four files](knight-gang-selfie-assets/)
+- **The founding four.** Knight, Rogue, Wizard, and Assassin stand shoulder to shoulder in that order from left to right. The XML prompt asks one of them to take the picture at arm's length in a bare room. [Founding four files](knight-gang-selfie-assets/) · [Group portrait](knight-gang-selfie-assets/knight-gang-selfie-images/knight-gang-founding-four-selfie.jpg) · [Selfie prompt](knight-gang-selfie-assets/knight-gang-selfie-prompts/knight-gang-founding-four-selfie-prompt.xml)
 - **The Tao Gang selfie.** Two files give the same group selfie instructions in XML and JSON. They call for seven character sheets and describe how to arrange the group and keep the camera outside the frame. [Tao Gang selfie prompts](selfie_prompt_modules/)
 
 ## Make or contribute a shot
