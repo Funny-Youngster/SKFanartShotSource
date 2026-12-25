@@ -1,6 +1,6 @@
 # SKFanartShotSource
 
-This is a collection of model sheets, comic panels, scene references, video takes, and prompts for Soul Knight fan productions. The sheets show how each character looks. The scene files show how the artists carry details such as Swordmaster's hair clip, the position of a teacup, or the direction of the afternoon light from one shot to the next.
+This archive brings together the artwork, prompts, and video takes for a series of Soul Knight fan projects. Use the model sheets to compare character designs, then follow a scene from its opening frame to the final shot. In the tea room, for example, you can track Swordmaster's hair clip, the position of her cup, and the direction of the afternoon light as the camera moves.
 
 ## Browse the demo
 
@@ -20,21 +20,23 @@ cd SKFanartShotSource
 
 ## Current collection
 
-The eight asset folders contain **77 files**.
+The eight asset folders contain **78 files**.
 
-- **41 character model sheets** cover the Knight Gang, the Tao Gang, and the Pantheon of Three.
+- **42 character model sheets** include 27 for the Knight Gang, 10 for the Tao Gang, and 5 for the Pantheon of Three.
 - **14 scene images** include three comic plates, seven frames from the tea room sequence, two Pantheon renders, the founding four selfie, and the confrontation among the ruins.
 - **19 prompts and specifications** cover the scenes, characters, and group pictures. This count includes the guide to reading a scene and the JSON instructions for rebuilding its setting.
 - **2 video takes** show alternate views of the tea room conversation.
 - **1 dialogue transcript** contains Swordmaster and Lancer's conversation about Rogue.
 
-The demo opens 62 files directly. You can browse all 55 images, play both videos, read the dialogue, and open four featured prompts. The other 15 prompts and specifications are in the folders below.
+The demo opens 63 files directly. You can browse all 56 images, play both videos, read the dialogue, and open four featured prompts. The other 15 prompts and specifications are in the folders below.
 
 ## Find the files
 
 ### Characters and the red carpet scene
 
-- **Knight Gang.** The 26 sheets include the founding four, Trapmaster, and Special Forces. The Beheaded holds a frying pan in one hand and a ball of blue light in the other. [Knight Gang sheets](KnightGangRefs/) · [Rogue](KnightGangRefs/rogue_model_sheet.png) · [Trapmaster](KnightGangRefs/trapmaster_model_sheet.jpg) · [Special Forces](KnightGangRefs/special_forces_model_sheet.jpeg) · [The Beheaded](KnightGangRefs/the_beheaded_model_sheet.jpeg)
+- **Knight Gang.** The 27 sheets include the founding four, Trapmaster, Special Forces, and Astromancer. The Beheaded holds a frying pan in one hand and a ball of blue light in the other. [Knight Gang sheets](KnightGangRefs/) · [Rogue](KnightGangRefs/rogue_model_sheet.png) · [Trapmaster](KnightGangRefs/trapmaster_model_sheet.jpg) · [Special Forces](KnightGangRefs/special_forces_model_sheet.jpeg) · [The Beheaded](KnightGangRefs/the_beheaded_model_sheet.jpeg)
+
+  Astromancer has long silver hair and wears a red coat with gold trim. The four standing views show a green star at the tip of the staff. Three portraits show the same motif on the blindfold. [Astromancer](KnightGangRefs/astromancer_model_sheet.jpg)
 
   Wizard wears a pointed brown hat and an ochre cape. Necromancer has curved horns and carries a staff topped with a skull. Both sheets show four standing views and three portraits. [Wizard](KnightGangRefs/wizard_model_sheet.jpg) · [Necromancer](KnightGangRefs/necromancer_model_sheet.jpg)
 
@@ -42,8 +44,15 @@ The demo opens 62 files directly. You can browse all 55 images, play both videos
 
   Miner carries her pickaxe across one shoulder. Element Envoy's sheet shows the gold mask and pale hood from four angles. [Miner](KnightGangRefs/miner_model_sheet.jpeg) · [Element Envoy](KnightGangRefs/element_envoy_model_sheet.jpeg)
 
-- **Tao Gang.** The 10 sheets include Swordmaster with and without her sword, two versions of Lancer, and two sheets for Yin Yang Adept's Yang form. In the first Yang sheet she stands with her arms at her sides. In the second she raises a hand beside a floating paper charm. [Tao Gang sheets](TaoGang_ModelSheets/) · [Swordmaster](TaoGang_ModelSheets/sword_master_model_sheet.jpeg) · [Yang form](TaoGang_ModelSheets/yin_yang_adept_yang_version_model_sheet.jpeg) · [Yang form with charm](TaoGang_ModelSheets/yin_yang_adept_yang_version_model_sheet_2.jpg)
-- **The Pantheon of Three.** This folder holds 11 files. Costume Prince and Trickster have two sheets each, and Warliege has one. Each character has an XML reference prompt. A fourth prompt describes the spotlight walk in plain text. The entrance artwork shows Costume Prince in his frog suit walking between Warliege and Trickster. The other image shows the empty hall. [Pantheon collection](the_pantheon_of_three/) · [Second Costume Prince sheet](the_pantheon_of_three/the_pantheon_of_three_model_sheets/costume_prince_model_sheet_2.jpeg) · [Spotlight walk prompt](the_pantheon_of_three/the_pantheon_of_three_prompt_library/the_pantheon_of_three_spotlight_walk_prompt_file.txt) · [Entrance artwork](the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_spotlight_entrance.jpeg)
+- **Tao Gang.** The 10 sheets include two versions each of Swordmaster, Lancer, and Yin Yang Adept. On her revised sheet, Swordmaster stands with her arms folded and her sword in a purple scabbard. Three portraits show her high ponytail from different angles. [Tao Gang sheets](TaoGang_ModelSheets/) · [Swordmaster](TaoGang_ModelSheets/sword_master_model_sheet.jpeg) · [Unarmed Swordmaster](TaoGang_ModelSheets/sword_master_model_sheet_unarmed.jpeg)
+
+  Both Yin Yang Adept sheets show her Yang form. In the first, she stands with her arms at her sides. In the second, she raises a hand beside a floating paper charm. [Yang form](TaoGang_ModelSheets/yin_yang_adept_yang_version_model_sheet.jpeg) · [Yang form with charm](TaoGang_ModelSheets/yin_yang_adept_yang_version_model_sheet_2.jpg)
+
+- **The Pantheon of Three.** The 11 files include five model sheets, four prompts, and two views of the hall. Costume Prince and Trickster have two sheets each, and Warliege has one. [Pantheon collection](the_pantheon_of_three/) · [Second Costume Prince sheet](the_pantheon_of_three/the_pantheon_of_three_model_sheets/costume_prince_model_sheet_2.jpeg)
+
+  Trickster has blue eyes on the first sheet. On the second, one eye is gold and the other is blue, with a small star under each. The second sheet also shows her sword and scabbard separately. [First Trickster sheet](the_pantheon_of_three/the_pantheon_of_three_model_sheets/trickster_model_sheet.jpg) · [Second Trickster sheet](the_pantheon_of_three/the_pantheon_of_three_model_sheets/trickster_model_sheet_2.jpg)
+
+  Each character has an XML reference prompt. A fourth prompt describes the spotlight walk in plain text. The entrance artwork shows Costume Prince in his frog suit walking between Warliege and Trickster. The other image shows the empty hall. [Spotlight walk prompt](the_pantheon_of_three/the_pantheon_of_three_prompt_library/the_pantheon_of_three_spotlight_walk_prompt_file.txt) · [Entrance artwork](the_pantheon_of_three/the_pantheon_of_three_scene_renders/the_pantheon_of_three_spotlight_entrance.jpeg)
 
 ### Comics and video
 
@@ -64,7 +73,7 @@ The demo opens 62 files directly. You can browse all 55 images, play both videos
 1. Choose a model sheet for each character and attach it to the prompt. If a character has two sheets, pick the version you want to use throughout the sequence.
 2. Choose a prompt from the scene folder. For the tea room conversation, start with the opening frame and use the prompt for the segment you want to make.
 3. When you continue a scene, use the preceding frame to match the camera angle, light, costumes, and props. For example, Swordmaster keeps the cup in the same hand while her sword rests against the bench.
-4. When adding a character, include a sheet that shows the design from several angles. Keep related files together, name the folder for the cast or scene, and describe the change in your commit. If a filename changes, update its references in the demo.
+4. When adding a character, include a sheet that shows the design from several angles. Keep related files together, name the folder for the cast or scene, and describe the change in your commit. If you rename a file, update its links in the README and the demo, including the thumbnail, full image, and filename shown in the gallery.
 
 ## Credits
 
